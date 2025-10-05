@@ -2,6 +2,34 @@
 
 ---
 
+## Table of Contents
+- [Functional Overview](#functional-overview)
+- [Safety](#safety)
+  - [Electrical Hazards](#electrical-hazards)
+  - [Fire Risk](#fire-risk)
+  - [Mechanical Hazards](#mechanical-hazards)
+  - [Chemical and Material Safety](#chemical-and-material-safety)
+- [Liability](#liability)
+- [Getting Started](#getting-started)
+  - [Powering Catalyst](#powering-catalyst)
+  - [Connecting Motors](#connecting-motors)
+  - [PWM Outputs](#pwm-outputs)
+- [Transmitter Binding](#transmitter-binding)
+- [Driving Mode](#driving-mode)
+- [Transmitter Setup](#transmitter-setup)
+- [Integration Considerations](#integration-considerations)
+- [Channel Mapping](#channel-mapping)
+- [Failsafe](#failsafe)
+- [Radio Configuration Mode](#radio-configuration-mode)
+- [Configuration Commands](#configuration-commands)
+- [AM32 Configuration](#am32-configuration)
+- [Troubleshooting](#troubleshooting)
+- [Acknowledgements](#acknowledgements)
+- [Sample Wiring Diagrams](#sample-wiring-diagrams)
+- [Beta Errata](#beta-errata)
+
+---
+
 ## Functional Overview
 
 ### Specifications
@@ -160,61 +188,5 @@ Wait 2 s after pulses; blue LED blinks to confirm.
 | 6 | Toggle mixing (Ch 1 & 2 become L/R) | Mixing disabled |
 | 7 | Factory reset (includes transmitter binding) | — |
 | 8 | Swap channels 3 & 4 | Ch 3 → PWM 1 / Ch 4 → PWM 2 |
-| 9 | Toggle braking | Braking enabled |
-| 10 | Toggle servo stretching | Disabled |
+| 9 |
 
----
-
-## AM32 Configuration
-
-Catalyst uses open-source **AM32 ESC firmware** and supports configuration for both left and right motors.
-
-Pre-configured for RR’s brushless MK3/4 motors.  
-If further configuration is needed:
-
-1. Solder wire to desired **PWM test point** (left/right).  
-2. Solder another wire to **VBAT GND**.  
-3. Connect ESC programmer to PWM + GND.  
-4. Power Catalyst (leave remote off).  
-   > Catalyst blocks AM32 configuration while the radio is active.  
-5. Remove wires after configuration.
-
----
-
-## Troubleshooting
-
-*(Add notes here as testing continues.)*
-
----
-
-## Acknowledgements
-
-- [Mark Robson and Malenki-Nano](https://github.com/MarkR42/malenki-nano/tree/master)  
-- [AM32 Team](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware)
-
----
-
-## Sample Wiring Diagrams
-
-### Dual Brushless Drive, Single Brushless Weapon Motor
-*(Insert image or diagram here)*
-
-### Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo
-*(Insert image or diagram here)*
-
----
-
-## Beta Errata
-
-**5-21-25**  
-- Second PWM pad was mapped to **channel 6** (not 4) in beta firmware.  
-- If transmitter cannot remap channels, use a mix to map Ch 4 → Ch 6.
-
-**5-22-25**  
-- Motors spin ~200 rpm faster in one direction.  
-- To fix drive imbalance, flip two phase wires on one motor and reverse that channel.
-
-**5-23-25**  
-- Built-in mixing is **disabled** by default; update table accordingly.
-
----
