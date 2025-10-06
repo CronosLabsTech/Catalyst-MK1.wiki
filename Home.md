@@ -31,6 +31,7 @@
 ---
 
 ## Functional Overview
+<img width="447" height="293" alt="image" src="https://github.com/user-attachments/assets/9200eef3-0ced-4cfb-966b-481a7df483aa" />
 
 ### Specifications
 - **Input Voltage:** 2–6S  
@@ -115,8 +116,7 @@ Two solder pads provide PWM outputs for servos or external ESCs.
 
 - If the transmitter connects **>5 s** after power-up, Catalyst enters **configuration mode**.  
 - To enter driving mode:  
-  - Center weapon stick (ch 3 / 4).  
-  - Moving drive stick drives the motors.
+  - Move drive stick, and you'll hear the motors arm
 
 ---
 
@@ -225,10 +225,10 @@ If further configuration is needed:
 ## Sample Wiring Diagrams
 
 ### Dual Brushless Drive, Single Brushless Weapon Motor
-*(Insert image or diagram here)*
+<img width="494" height="276" alt="image" src="https://github.com/user-attachments/assets/56eb7e62-ba32-4591-8221-0f33dddd1b62" />
 
 ### Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo
-*(Insert image or diagram here)*
+<img width="491" height="277" alt="image" src="https://github.com/user-attachments/assets/6ad0bb7b-ec12-42da-b33d-defc5f038dd4" />
 
 ---
 
