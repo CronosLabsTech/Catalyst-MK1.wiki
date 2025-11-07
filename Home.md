@@ -31,7 +31,7 @@
 ---
 
 ## Functional Overview
-<img width="447" height="293" alt="image" src="https://github.com/user-attachments/assets/9200eef3-0ced-4cfb-966b-481a7df483aa" />
+<img width="600" height="530" alt="image" src="https://github.com/user-attachments/assets/583253ff-303f-4d14-a775-62ed49730af3" />
 
 ### Specifications
 - **Input Voltage:** 2–6S  
@@ -181,15 +181,16 @@ Wait 2 s after pulses; blue LED blinks to confirm.
 | # of Pulses | Function | Default |
 |--------------|-----------|----------|
 | 1 | No effect | — |
-| 2 | Toggle invert left-hand channel | Not inverted |
-| 3 | Toggle invert right-hand channel | Not inverted |
-| 4 | Toggle invert weapon channel | Not inverted |
+| 2 | Toggle invert left-hand drive channel | Not inverted |
+| 3 | Toggle invert right-hand drive channel | Not inverted |
+| 4 | Toggle invert weapon channel 3 | Not inverted |
 | 5 | Reset configuration (keep bind settings) | — |
 | 6 | Toggle mixing (Ch 1 & 2 become L/R) | Mixing disabled |
 | 7 | Factory reset (includes transmitter binding) | — |
 | 8 | Swap channels 3 & 4 | Ch 3 → PWM 1 / Ch 4 → PWM 2 |
-| 9 | Toggle braking | Braking enabled |
-| 10 | Toggle servo stretching | Disabled |
+| 9 | Toggle AM32 Configuration | AM32 Configuration enabled |
+| 10 | Toggle xxxxxxxxxxxxxxx
+| 11 | Toggle servo stretching | Disabled |
 
 ---
 
@@ -200,12 +201,15 @@ Catalyst uses open-source **AM32 ESC firmware** and supports configuration for b
 Pre-configured for RR’s brushless MK3/4 motors.  
 If further configuration is needed:
 
-1. Solder wire to desired **PWM test point** (left/right).  
-2. Solder another wire to **VBAT GND**.  
-3. Connect ESC programmer to PWM + GND.  
-4. Power Catalyst (leave remote off).  
-   > Catalyst blocks AM32 configuration while the radio is active.  
-5. Remove wires after configuration.
+1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = Right Motor ESC, CH4 = Left Motor RSC**  
+2. Connect AM32 Programmer GND wire to Catalyst GND pad.
+3. Connect battery to Catalyst power input pads **VBAT/GND**.  
+4. Connect ESC programmer to computer.
+5. Power Catalyst (leave remote off).  
+   > With AM32 Configuration enabled (default), the red LED will blink ~1Hz, indicating it's ready for configuration
+6. Use https://am32.ca/configurator or similar, to connect to the programmer, and configure settings as desired
+   > Repeat for other drive side by using other weapon PWM pad
+7. Remove wires after configuration, Catalyst will startup normally once the programmer is disconnected.
 
 ---
 
