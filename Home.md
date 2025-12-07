@@ -48,32 +48,6 @@
 
 ---
 
-## Safety
-
-### Electrical Hazards
-Catalyst operates at voltages high enough to cause sparks or fire if misused.  
-- Never short battery leads.  
-- Avoid handling powered circuits unless necessary.  
-- Use care when soldering — ensure ventilation and beware of hot tools and molten solder.
-
-### Fire Risk
-- Only use high-quality, undamaged LiPo batteries (2S–6S).  
-- Do **not** operate near flammable materials.  
-- Always supervise charging/discharging.  
-- Use LiPo-safe charging bags or containers.
-
-### Mechanical Hazards
-- Do not test or operate robots where people or pets are present.  
-- Secure your robot on a test stand or disable weapons during testing.  
-- Spinning weapons and drives can cause injury — always test in a proper test box.
-
-### Chemical and Material Safety
-- Follow all safety instructions from battery and solder manufacturers.  
-- Dispose of damaged LiPos and e-waste properly.  
-- Avoid inhaling fumes from solder or burnt components.
-
----
-
 ## Liability
 
 Catalyst is intended for use by individuals with working knowledge of robotics and electronics.  
@@ -125,8 +99,7 @@ Sample wiring diagrams are included later in the manual
 ## Driving Mode
 
 - If the transmitter connects **>5 s** after power-up, Catalyst enters **configuration mode**.  
-- To enter driving mode:  
-  - Move drive stick, and you'll hear the motors arm
+- To enter driving mode, move drive stick, and the motors will arm
 
 ---
 
@@ -146,6 +119,8 @@ This is usually unmapped by default — refer to your transmitter’s manual.
 - Protect Catalyst (heat shrink or Kapton tape) after wiring is verified.  
 - Avoid placing Catalyst near large metal or carbon fiber surfaces.  
 - Do not constrain the board such that components near edges are stressed or broken.
+- Always inspect solder joints and look for shorts between pads before powering Catalyst
+- Always use a short-saver on first power up after installing Catalyst. This can catch electric issues that could damage your bot.
 
 ---
 
@@ -223,6 +198,9 @@ If further configuration is needed:
 Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unintentionally, you'll need to use the firmware configuration section to toggle off the AM32 configuration. 
 
 ---
+
+## LED Status Indicaors
+
 
 ## Troubleshooting
 
