@@ -93,11 +93,11 @@ Weapon ESC power wires can also connect to these pads.
 
 Catalyst is able to be used with a wide range of input voltages, but for 5s-6S operation, special care must be taken to prevent damage from transient voltage spikes generated from weapon systems.
 
-<img width="277" height="153" alt="image" src="https://github.com/user-attachments/assets/606b10ef-84fb-4fa2-bf51-b22634dfd80a" />
+<img width="554" height="306" alt="image" src="https://github.com/user-attachments/assets/606b10ef-84fb-4fa2-bf51-b22634dfd80a" />
 
 IMPORTANT:
-For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond
-For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage
+For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
+For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
 
 ### Connecting Motors
 The AM32 ESC design supports both 1 lb and 3 lb robots.  
