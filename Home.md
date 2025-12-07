@@ -200,7 +200,7 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ---
 
 ## LED Status Indicators
-<img width="509" height="66" alt="image" src="https://github.com/user-attachments/assets/17583d1c-46d2-4d6f-b88f-18368f66d7d8" />
+<img width="1020" height="124" alt="image" src="https://github.com/user-attachments/assets/00ac2cae-245a-418d-a7db-7455ca60a558" />
 
 
 
