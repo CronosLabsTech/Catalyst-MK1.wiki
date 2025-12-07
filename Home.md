@@ -92,46 +92,46 @@ Use the double-sided power input solder pads to connect a 2–6 S LiPo battery p
 Weapon ESC power wires can also connect to these pads.
 
 <table>
-  <tr style="background-color:#e0e0e0; font-weight:bold;">
-    <td>Catalyst Power Configurations</td>
-    <td>Standard</td>
-    <td>HV</td>
+  <tr bgcolor="#e0e0e0">
+    <td><b>Catalyst Power Configurations</b></td>
+    <td><b>Standard</b></td>
+    <td><b>HV</b></td>
   </tr>
 
-  <tr style="font-weight:bold;">
-    <td>Cell Count</td>
-    <td>4.20</td>
-    <td>4.35</td>
+  <tr>
+    <td><b>Cell Count</b></td>
+    <td><b>4.20</b></td>
+    <td><b">4.35</b></td>
   </tr>
 
   <!-- Light Green Rows -->
-  <tr style="background-color:#d9fdd3;">
+  <tr bgcolor="#d9fdd3">
     <td>2s</td>
     <td>8.4</td>
     <td>8.7</td>
   </tr>
 
-  <tr style="background-color:#d9fdd3;">
+  <tr bgcolor="#d9fdd3">
     <td>3s</td>
     <td>12.6</td>
     <td>13.05</td>
   </tr>
 
-  <tr style="background-color:#d9fdd3;">
+  <tr bgcolor="#d9fdd3">
     <td>4s</td>
     <td>16.8</td>
     <td>17.4</td>
   </tr>
 
   <!-- Light Yellow Row -->
-  <tr style="background-color:#fff4b8;">
+  <tr bgcolor="#fff4b8">
     <td>5s</td>
     <td>21</td>
     <td>21.75</td>
   </tr>
 
   <!-- Light Red Row -->
-  <tr style="background-color:#ffd6d6;">
+  <tr bgcolor="#ffd6d6">
     <td>6s</td>
     <td>25.2</td>
     <td>26.1</td>
