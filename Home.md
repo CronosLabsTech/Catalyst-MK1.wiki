@@ -100,7 +100,7 @@ For 5s usage, an external capacitor and spike absorber are recommended for beetl
 For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
 
 ### Connecting Motors
-The AM32 ESC design supports both 1 lb and 3 lb robots.  
+The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested in some larger bots.
 - Connect motors to the three solder pads for each drive side.  
 - **Top pads:** Left motor  
 - **Bottom pads:** Right motor  
@@ -109,14 +109,16 @@ The AM32 ESC design supports both 1 lb and 3 lb robots.
 ### PWM Outputs
 Two solder pads provide PWM outputs for servos or external ESCs.  
 > ⚠️ If using a servo, use a BEC — Catalyst does **not** include one.
+Sample wiring diagrams are included later in the manual
 
 ---
 
 ## Transmitter Binding
 
-- Catalyst pairs automatically on first power-up (blue flashing LED).  
-- If already paired and no connection within 90 s, it re-enters bind mode.  
+- Catalyst enters pairing mode automatically on first power-up (blue flashing LED).  
+- If already paired and no connection within 90s, it re-enters bind mode.  
 - **Solid blue LED** indicates successful connection.
+- **Red LED only indicates radio is already paired to a transmitter, connect that controller, or wait for the 90sec delay to reenter binding mode
 
 ---
 
@@ -176,8 +178,7 @@ Catalyst supports persistent firmware configuration similar to the Malenki Nano.
 3. Turn receiver **on**.  
 4. After 5 s, turn transmitter **on**.  
 
-The blue LED blinks (~90% duty cycle) while in configuration mode.  
-Mode exits once the weapon channel is centered and throttle is moved.
+The blue LED blinks at around a 1Hz rate while in configuration mode. Once the drive stick has been moved, the Catalyst will exit configuration mode and enable its outputs.
 
 ---
 
@@ -218,6 +219,8 @@ If further configuration is needed:
 6. Use https://am32.ca/configurator or similar, to connect to the programmer, and configure settings as desired
    > Repeat for other drive side by using other weapon PWM pad
 7. Remove wires after configuration, Catalyst will startup normally once the programmer is disconnected.
+
+Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unintentionally, you'll need to use the firmware configuration section to toggle off the AM32 configuration. 
 
 ---
 
