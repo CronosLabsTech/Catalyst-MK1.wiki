@@ -88,56 +88,16 @@ Use of Catalyst is entirely **at the user’s own risk**.
 ## Getting Started
 
 ### Powering Catalyst
-Use the double-sided power input solder pads to connect a 2–6 S LiPo battery pack.  
+Use the double-sided power input solder pads to connect a 2–6 S LiPo battery pack.
 Weapon ESC power wires can also connect to these pads.
 
-<table>
-  <tr bgcolor="#e0e0e0">
-    <td><b>Catalyst Power Configurations</b></td>
-    <td><b>Standard</b></td>
-    <td><b>HV</b></td>
-  </tr>
+Catalyst is able to be used with a wide range of input voltages, but for 5s-6S operation, special care must be taken to prevent damage from transient voltage spikes generated from weapon systems.
 
-  <tr>
-    <td><b>Cell Count</b></td>
-    <td><b>4.20</b></td>
-    <td><b">4.35</b></td>
-  </tr>
+<img width="277" height="153" alt="image" src="https://github.com/user-attachments/assets/606b10ef-84fb-4fa2-bf51-b22634dfd80a" />
 
-  <!-- Light Green Rows -->
-  <tr bgcolor="#d9fdd3">
-    <td>2s</td>
-    <td>8.4</td>
-    <td>8.7</td>
-  </tr>
-
-  <tr bgcolor="#d9fdd3">
-    <td>3s</td>
-    <td>12.6</td>
-    <td>13.05</td>
-  </tr>
-
-  <tr bgcolor="#d9fdd3">
-    <td>4s</td>
-    <td>16.8</td>
-    <td>17.4</td>
-  </tr>
-
-  <!-- Light Yellow Row -->
-  <tr bgcolor="#fff4b8">
-    <td>5s</td>
-    <td>21</td>
-    <td>21.75</td>
-  </tr>
-
-  <!-- Light Red Row -->
-  <tr bgcolor="#ffd6d6">
-    <td>6s</td>
-    <td>25.2</td>
-    <td>26.1</td>
-  </tr>
-</table>
-
+IMPORTANT:
+For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond
+For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage
 
 ### Connecting Motors
 The AM32 ESC design supports both 1 lb and 3 lb robots.  
