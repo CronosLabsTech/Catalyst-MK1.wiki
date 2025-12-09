@@ -26,7 +26,7 @@
 - [Troubleshooting](#troubleshooting)
 - [Acknowledgements](#acknowledgements)
 - [Sample Wiring Diagrams](#sample-wiring-diagrams)
-- [Beta Errata](#beta-errata)
+- [Errata](#errata)
 
 ---
 
