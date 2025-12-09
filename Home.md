@@ -208,7 +208,11 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ---
 
 ## LED Status Indicators
-<img width="1020" height="124" alt="image" src="https://github.com/user-attachments/assets/00ac2cae-245a-418d-a7db-7455ca60a558" />
+| Color | **Slow Blink** | **Fast Blink** | **Solid** |
+| :----- | :------------- | :------------- | :-------- |
+| Red | AM32 configuration mode | Not implemented | Power on / device active |
+| Blue | Firmware configuration mode | Radio pairing mode | Radio connected |
+
 
 ## Software Upgrading
 Catalyst is set up so that users can update MCU firmware. Soldering an AM32 programmer to the PRG test point and running a provided SW utility will allow users to access bug fixes and enhancements throughout the evolution of this product. 
