@@ -238,17 +238,6 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 
 ---
 
-## Beta Errata
-
-**5-21-25**  
-- Second PWM pad was mapped to **channel 6** (not 4) in beta firmware.  
-- If transmitter cannot remap channels, use a mix to map Ch 4 → Ch 6.
-
-**5-22-25**  
-- Motors spin ~200 rpm faster in one direction.  
-- To fix drive imbalance, flip two phase wires on one motor and reverse that channel.
-
-**5-23-25**  
-- Built-in mixing is **disabled** by default; update table accordingly.
+##Errata
 
 ---
