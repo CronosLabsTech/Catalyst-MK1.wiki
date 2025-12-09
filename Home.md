@@ -134,8 +134,8 @@ This is usually unmapped by default — refer to your transmitter’s manual.
 
 ## Channel Mapping
 
-| Channel | Function |
-|----------|-----------|
+| *Channel* | *Function* |
+|:----------|:-----------|
 | 1 | Steering (Left/Right) |  
 | 2 | Throttle (Forward/Backward) |  
 | 3 | Weapon (PWM 1 Output) |  
