@@ -71,12 +71,12 @@ Catalyst is able to be used with a wide range of input voltages, but for 5s-6S o
 
 | **Cell Count** | **Standard** | **HV** |
 | :------------- | :----------- | :----- |
-| **1s** | 4.20 | 4.35 |
-| **2s** | 8.4 | 8.7 |
-| **3s** | 12.6 | 13.05 |
-| **4s** | 16.8 | 17.4 |
-| **5s*** | 21 | 21.75 |
-| **6s**** | 25.2 | 26.1 |
+| 1s | 4.20 | 4.35 |
+| 2s | 8.4 | 8.7 |
+| 3s | 12.6 | 13.05 |
+| 4s | 16.8 | 17.4 |
+| 5s* | 21 | 21.75 |
+| 6s** | 25.2 | 26.1 |
 
 ### *For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
 ### **For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
@@ -170,8 +170,8 @@ The blue LED blinks at around a 1Hz rate while in configuration mode. Once the d
 Configuration is controlled via **Channel 5** pulses (high = 2000 µs, low = 1000 µs).  
 Wait 2 s after pulses; blue LED blinks to confirm.
 
-| # of Pulses | Function | Default |
-|--------------|-----------|----------|
+| **# of Pulses** | **Function** | **Default** |
+|--------------|:-----------|:----------|
 | 1 | No effect | — |
 | 2 | Toggle invert left-hand drive channel | Not inverted |
 | 3 | Toggle invert right-hand drive channel | Not inverted |
