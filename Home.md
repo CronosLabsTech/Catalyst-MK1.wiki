@@ -32,6 +32,7 @@
 
 ## Functional Overview
 <img width="600" height="530" alt="image" src="https://github.com/user-attachments/assets/583253ff-303f-4d14-a775-62ed49730af3" />
+<img width="600" height="530" alt="Overview MK1" src="https://github.com/user-attachments/assets/971a887c-fe59-4510-a549-be70fdd3616a" />
 
 ### Specifications
 - **Input Voltage:** 2–6S(see power section for 5/6s use)
