@@ -117,7 +117,7 @@ Most transmitters default to **Mode 2**:
 - Left stick: Weapon (channels 3 & 4)  
 - Right stick: Drive  
 
-Map **channel 5** to an AUX switch for firmware configuration and drive-invert features.  
+Map **channel 5** to an AUX switch for radio configuration and drive-invert features.  
 This is usually unmapped by default — refer to your transmitter’s manual.
 
 ---
@@ -153,7 +153,7 @@ No transmitter setup required — loss of signal turns off all outputs.
 
 ## Radio Configuration Mode
 
-Catalyst supports persistent firmware configuration similar to the Malenki Nano.
+Catalyst supports persistent radio configuration.
 
 **To enter configuration mode:**
 1. Turn transmitter **off**.  
@@ -180,7 +180,7 @@ Wait 2 s after pulses; blue LED blinks to confirm.
 | 6 | Toggle mixing (Ch 1 & 2 become L/R) | Mixing disabled |
 | 7 | Factory reset (includes transmitter binding) | — |
 | 8 | Swap channels 3 & 4 | Ch 3 → PWM 1 / Ch 4 → PWM 2 |
-| 9 | Toggle AM32 Configuration | AM32 Configuration enabled |
+| 9 | Toggle AM32 Configuration | AM32 Configuration enabled(see below) |
 | 10 | Toggle xxxxxxxxxxxxxxx
 | 11 | Toggle servo stretching | Disabled |
 
@@ -191,8 +191,9 @@ Wait 2 s after pulses; blue LED blinks to confirm.
 Catalyst uses open-source **AM32 ESC firmware** and supports configuration for both left and right motors.
 
 Pre-configured for RR’s brushless MK3/4 motors.  
-If further configuration is needed:
 
+
+If further configuration is needed, and AM32 configuration is enabled, you can configure AM32 settings by following these steps:
 1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = Right Motor ESC, CH4 = Left Motor RSC**  
 2. Connect AM32 Programmer GND wire to Catalyst GND pad.
 3. Connect battery to Catalyst power input pads **VBAT/GND**.  
@@ -203,7 +204,7 @@ If further configuration is needed:
    > Repeat for other drive side by using other weapon PWM pad
 7. Remove wires after configuration, Catalyst will startup normally once the programmer is disconnected.
 
-Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unintentionally, you'll need to use the firmware configuration section to toggle off the AM32 configuration. 
+Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unintentionally, you'll need to use the radio configuration section to toggle off the AM32 configuration. 
 
 ---
 
@@ -211,7 +212,7 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 | Color | **Slow Blink** | **Fast Blink** | **Solid** |
 | :----- | :------------- | :------------- | :-------- |
 | Red | AM32 configuration mode | Not implemented | Power on / device active |
-| Blue | Firmware configuration mode | Radio pairing mode | Radio connected |
+| Blue | Radio configuration mode | Radio pairing mode | Radio connected |
 
 
 ## Software Upgrading
