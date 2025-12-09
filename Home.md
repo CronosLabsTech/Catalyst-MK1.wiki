@@ -69,6 +69,17 @@ Weapon ESC power wires can also connect to these pads.
 Catalyst is able to be used with a wide range of input voltages, but for 5s-6S operation, special care must be taken to prevent damage from transient voltage spikes generated from weapon systems.
 
 <img width="554" height="306" alt="image" src="https://github.com/user-attachments/assets/606b10ef-84fb-4fa2-bf51-b22634dfd80a" />
+# Catalyst Power Configurations
+
+| **Cell Count** | **Standard** | **HV** |
+| :------------- | :----------- | :----- |
+| **4.20** | 4.20 | 4.35 |
+| **2s** | 8.4 | 8.7 |
+| **3s** | 12.6 | 13.05 |
+| **4s** | 16.8 | 17.4 |
+| **5s** | 21 | 21.75 |
+| **6s** | 25.2 | 26.1 |
+
 
 IMPORTANT:
 For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
