@@ -100,7 +100,7 @@ Sample wiring diagrams are included later in the manual
 - Catalyst enters pairing mode automatically on first power-up (blue flashing LED).  
 - If already paired and no connection within 90s, it re-enters bind mode.  
 - **Solid blue LED** indicates successful connection.
-- **Solid red LED only** indicates radio is already paired to a transmitter, connect that controller, or wait for the 90sec delay to reenter binding mode
+- **Solid red LED only indicates radio is already paired to a transmitter. Either turn on that controller to bind it to Catalyst, or wait 90 sec to reenter binding mode (blinking blue LED)
 
 ---
 
