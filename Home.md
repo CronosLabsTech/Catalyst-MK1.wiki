@@ -238,6 +238,6 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 
 ---
 
-##Errata
+## Errata
 
 ---
