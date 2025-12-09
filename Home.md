@@ -71,7 +71,7 @@ Catalyst is able to be used with a wide range of input voltages, but for 5s-6S o
 
 | **Cell Count** | **Standard** | **HV** |
 | :------------- | :----------- | :----- |
-| **4.20** | 4.20 | 4.35 |
+| **1s** | 4.20 | 4.35 |
 | **2s** | 8.4 | 8.7 |
 | **3s** | 12.6 | 13.05 |
 | **4s** | 16.8 | 17.4 |
@@ -134,7 +134,7 @@ This is usually unmapped by default — refer to your transmitter’s manual.
 
 ## Channel Mapping
 
-| *Channel* | *Function* |
+| **Channel** | **Function** |
 |:----------|:-----------|
 | 1 | Steering (Left/Right) |  
 | 2 | Throttle (Forward/Backward) |  
