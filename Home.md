@@ -134,13 +134,13 @@ This is usually unmapped by default — refer to your transmitter’s manual.
 
 ## Channel Mapping
 
-| Channel | Function | Notes |
-|----------|-----------|-------|
-| 1 | Steering (Left/Right) |  |
-| 2 | Throttle (Forward/Backward) |  |
-| 3 | Weapon (PWM 1 Output) |  |
-| 4 | Weapon (PWM 2 Output) |  |
-| 5 | Invert throttle (Driving mode) / Configuration (Config mode) |  |
+| Channel | Function |
+|----------|-----------|
+| 1 | Steering (Left/Right) |  
+| 2 | Throttle (Forward/Backward) |  
+| 3 | Weapon (PWM 1 Output) |  
+| 4 | Weapon (PWM 2 Output) |  
+| 5 | Invert throttle (Driving mode) / Configuration (Config mode) |  
 
 ---
 
