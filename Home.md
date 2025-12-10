@@ -298,7 +298,7 @@ It is important to secure what you're soldering to avoid being burned or damagin
   style="max-width: 100%; height: auto;">
 
 ### Tin Catalyst Pads and wires
-Catalyst has a high thermal mass and  it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first!
+Catalyst has a high thermal mass and it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first! Apply a generous amount of solder to all pads you intend to use. Trim exposed wire lengths to be similar to pad length to avoid excess shorting risks.
 
 <img
   src="https://github.com/user-attachments/assets/fd7c8974-e6e0-48ad-9bdb-53c5e52051d5"
@@ -318,5 +318,34 @@ Catalyst has a high thermal mass and  it is important to use enough heat to full
 <img
   src="https://github.com/user-attachments/assets/8d264275-ec33-4058-86b5-0c5296d85fc7"
   alt="20251209_233410"
+  style="max-width: 100%; height: auto;">
+
+### Soldering the Wires
+With the wires and pads tinned, all you have to do now is hold each wire to the pad, and heat it up with your soldering iron. Add flux if your solder is having a hard time flowing. You may also need to increase your heat if you're not fully melting the solder.
+
+Some examples of fully soldered joints(leaded solder, no clean flux), minimized conductor exposure from each wire.
+
+The battery and switch wires.
+<img
+  src="https://github.com/user-attachments/assets/9ad91e03-3fa1-4915-953f-215b41742c57"
+  alt="20251209_233232"
+  style="max-width: 100%; height: auto;">
+
+The weapon ESC wires
+<img
+  src="https://github.com/user-attachments/assets/88b4e592-f562-4565-95ad-fbfddf73815c"
+  alt="20251209_233441"
+  style="max-width: 100%; height: auto;">
+
+The drive motor wires
+<img
+  src="https://github.com/user-attachments/assets/dce17b6e-264c-40c0-9241-59839f6ed8bc"
+  alt="20251209_233834"
+  style="max-width: 100%; height: auto;">
+
+The weapon ESC signal wire
+<img
+  src="https://github.com/user-attachments/assets/94c2529a-c473-4264-a737-eb3c33092d7b"
+  alt="20251209_234043"
   style="max-width: 100%; height: auto;">
 
