@@ -42,7 +42,7 @@
   <img 
     alt="Overview MK1"
     src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    style="max-width: 100%; height: auto;">
+    style="max-width: 80%; height: auto;">
 </picture>
 
 
@@ -265,7 +265,7 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 <img 
   alt="image" 
   src="https://github.com/user-attachments/assets/6ad0bb7b-ec12-42da-b33d-defc5f038dd4"
-  style="max-width: 300px; width: 100%; height: auto;">
+  style="max-width: 500px; width: 100%; height: auto;">
 
 
 ---
