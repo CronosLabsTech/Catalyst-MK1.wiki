@@ -209,10 +209,14 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ---
 
 ## LED Status Indicators
-| Color | **Slow Blink** | **Fast Blink** | **Solid** |
-| :----- | :------------- | :------------- | :-------- |
-| Red | AM32 configuration mode | Not implemented | Power on / device active |
-| Blue | Radio configuration mode | Radio pairing mode | Radio connected |
+| LED Behavior / Operational Mode | Blue | Red |
+| :------------------------------ | :--- | :-- |
+| Radio Pairing Mode              | Blink | Solid |
+| Radio Connected, Normal Use     | Solid | Solid |
+| Radio Config Mode               | Solid | Blink |
+| AM32 Config Mode                | Off | Blink |
+| RX issue                        | Off | Slow blink |
+
 
 
 ## Software Upgrading
