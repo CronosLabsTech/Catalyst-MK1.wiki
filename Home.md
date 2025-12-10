@@ -215,7 +215,7 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 | Radio Connected, Normal Use     | Solid | Solid |
 | Radio Config Mode               | Solid | Blink |
 | AM32 Config Mode                | Off | Blink |
-| RX issue                        | Off | Slow blink |
+| Catalyst RX issue               | Off | Slow blink |
 
 
 
