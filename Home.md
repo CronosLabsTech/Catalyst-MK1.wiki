@@ -31,7 +31,6 @@
 ---
 
 ## Functional Overview
-<img width="600" height="530" alt="image" src="https://github.com/user-attachments/assets/583253ff-303f-4d14-a775-62ed49730af3" />
 
 <picture>
   <source 
