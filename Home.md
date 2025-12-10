@@ -293,7 +293,7 @@ Some basic info on how to be successful when soldering Catalyst and other combat
 It is important to secure what you're soldering to avoid being burned or damaging parts. If using an alligator-clip style holder, please clamp it to the FET/CAP potion of the board, and not over the passives and ICs. These parts are larger and more secure to take a bit of firm pressure. Clips that are too strong could still damage catalyst, proceed with caution.
 
 <img
-  src="https://github.com/user-attachments/assets/187aa594-0cc4-46fc-8177-e904c47e1085"
+  src=https://github.com/user-attachments/assets/1ba49e4b-e121-46dd-b06b-a1aebbdf5038
   alt="20251209_232815"
   style="max-width: 100%; height: auto;">
 
@@ -301,7 +301,7 @@ It is important to secure what you're soldering to avoid being burned or damagin
 Catalyst has a high thermal mass and  it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first!
 
 <img
-  src="https://github.com/user-attachments/assets/55917549-fe31-49f2-82c1-af30cb844e3b"
+  src="https://github.com/user-attachments/assets/fd7c8974-e6e0-48ad-9bdb-53c5e52051d5"
   alt="20251209_233037"
   style="max-width: 100%; height: auto;">
 
@@ -311,12 +311,13 @@ Catalyst has a high thermal mass and  it is important to use enough heat to full
   style="max-width: 100%; height: auto;">
 
 <img
-  src="https://github.com/user-attachments/assets/0b3b86f8-aab2-4305-a4cd-536ca1dc1818"
+  src="https://github.com/user-attachments/assets/9f883d34-2ffc-477a-af97-dddd34bdc973"
+
   alt="20251209_233731"
   style="max-width: 100%; height: auto;">
 
 <img
-  src="https://github.com/user-attachments/assets/46c6b0e4-bf08-4c97-af08-2b5b3068e9d8"
+  src="https://github.com/user-attachments/assets/8d264275-ec33-4058-86b5-0c5296d85fc7"
   alt="20251209_233410"
   style="max-width: 100%; height: auto;">
 
