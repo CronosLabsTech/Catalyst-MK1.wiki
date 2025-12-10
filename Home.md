@@ -349,3 +349,21 @@ The weapon ESC signal wire
   alt="20251209_234043"
   style="max-width: 100%; height: auto;">
 
+### Next Steps & Precautions
+It's important to test your hardware before sealing everything up with tape. 
+1. **Before first power on, double check for obvious short circuits between adjacent wires, and solder pads.** 
+2. It is recommended to power your bot for the first time with a short-saver or some kind of over current protection. You can save Catalyst, as well as the rest of your bot if you have a short. 
+3. **Please test your bot responsibly, elevate wheels off of tables or surfaces, lock weapons, place in appropriate test box, etc.** 
+4. Be careful of carbon fiber parts and exposed solder joints during testing, they can cause shorts and damage your parts.
+5. Once you've validated all electrical functionality, you can insulate your solder joints in a number of ways. The easiest I've found is just applying some kapton or similar tape.
+
+<img
+  src="https://github.com/user-attachments/assets/1e602bbe-0bc6-4128-a2f3-87dfe84d5b0b"
+  alt="20251209_234154"
+  style="max-width: 100%; height: auto;">
+
+<img
+  src="https://github.com/user-attachments/assets/9e373f8d-8f89-4ff9-9897-99316c227a2f"
+  alt="20251209_234206"
+  style="max-width: 100%; height: auto;">
+
