@@ -311,8 +311,7 @@ Catalyst has a high thermal mass and  it is important to use enough heat to full
   style="max-width: 100%; height: auto;">
 
 <img
-  src="https://github.com/user-attachments/assets/9f883d34-2ffc-477a-af97-dddd34bdc973"
-
+  src="https://github.com/user-attachments/assets/24df8110-8c05-47ea-aa72-8faffef8e1b3"
   alt="20251209_233731"
   style="max-width: 100%; height: auto;">
 
