@@ -77,7 +77,18 @@ Use of Catalyst is entirely **at the user’s own risk**.
 
 ### Powering Catalyst
 Use the double-sided power input solder pads to connect a 2–6 S LiPo battery pack.
+
+<img 
+  alt="image" 
+  src="https://github.com/user-attachments/assets/8ea9cea2-caec-497d-be5e-4a1538accdbe"  
+  style="max-width: 100%; width: 100%; height: auto;">
+
+
 Weapon ESC power wires can also connect to these pads.
+<img 
+  src="https://github.com/user-attachments/assets/2b23b430-5f94-4555-836a-90603e1adcd6" 
+  style="max-width: 100%; width: 100%; height: auto;">
+
 
 Catalyst is able to be used with a wide range of input voltages, but for 5s-6S operation, special care must be taken to prevent damage from transient voltage spikes generated from weapon systems.
 
