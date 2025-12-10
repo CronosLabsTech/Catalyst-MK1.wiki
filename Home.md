@@ -253,19 +253,23 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 
 ## Sample Wiring Diagrams
 
+<img width="960" height="540" alt="Catalyst wiring_w_BEC" src="https://github.com/user-attachments/assets/7f9e26ab-245b-4ee1-8ef5-ea7de1478426" />
+<img width="960" height="540" alt="Catalyst wiring" src="https://github.com/user-attachments/assets/f55bcba3-3168-4386-85a6-ef20f4774891" />
+
+
 ### Dual Brushless Drive, Single Brushless Weapon Motor
 <img 
   alt="image" 
-  src="https://github.com/user-attachments/assets/56eb7e62-ba32-4591-8221-0f33dddd1b62"
-  style="max-width: 300px; width: 100%; height: auto;">
+  src="src="https://github.com/user-attachments/assets/f55bcba3-3168-4386-85a6-ef20f4774891""
+  style="max-width: 100%; width: 100%; height: auto;">
 
 
 ### Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo
 
 <img 
   alt="image" 
-  src="https://github.com/user-attachments/assets/6ad0bb7b-ec12-42da-b33d-defc5f038dd4"
-  style="max-width: 500px; width: 100%; height: auto;">
+  src="https://github.com/user-attachments/assets/7f9e26ab-245b-4ee1-8ef5-ea7de1478426"
+  style="max-width: 100%; width: 100%; height: auto;">
 
 
 ---
