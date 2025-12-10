@@ -284,3 +284,39 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 ## Errata
 
 ---
+
+
+## Soldering Catalyst
+Some basic info on how to be successful when soldering Catalyst and other combat-related electronics.
+
+### Secure Catalyst
+It is important to secure what you're soldering to avoid being burned or damaging parts. If using an alligator-clip style holder, please clamp it to the FET/CAP potion of the board, and not over the passives and ICs. These parts are larger and more secure to take a bit of firm pressure. Clips that are too strong could still damage catalyst, proceed with caution.
+
+<img
+  src="https://github.com/user-attachments/assets/187aa594-0cc4-46fc-8177-e904c47e1085"
+  alt="20251209_232815"
+  style="max-width: 100%; height: auto;">
+
+### Tin Catalyst Pads and wires
+Catalyst has a high thermal mass and  it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first!
+
+<img
+  src="https://github.com/user-attachments/assets/55917549-fe31-49f2-82c1-af30cb844e3b"
+  alt="20251209_233037"
+  style="max-width: 100%; height: auto;">
+
+<img
+  src="https://github.com/user-attachments/assets/74c81880-fe3a-4b47-aa4b-1d2b00619f71"
+  alt="20251209_233153"
+  style="max-width: 100%; height: auto;">
+
+<img
+  src="https://github.com/user-attachments/assets/0b3b86f8-aab2-4305-a4cd-536ca1dc1818"
+  alt="20251209_233731"
+  style="max-width: 100%; height: auto;">
+
+<img
+  src="https://github.com/user-attachments/assets/46c6b0e4-bf08-4c97-af08-2b5b3068e9d8"
+  alt="20251209_233410"
+  style="max-width: 100%; height: auto;">
+
