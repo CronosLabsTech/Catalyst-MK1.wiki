@@ -40,11 +40,11 @@
     media="(prefers-color-scheme: light)" 
     srcset="https://github.com/user-attachments/assets/7210fd55-c8af-4838-8fae-00a47d16e9fd"> 
   <img 
-    alt="Overview MK1" 
+    alt="Overview MK1"
     src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    width="600"
-    height="530">
+    style="max-width: 100%; height: auto;">
 </picture>
+
 
 
 ### Specifications
