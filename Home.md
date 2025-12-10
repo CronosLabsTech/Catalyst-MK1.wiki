@@ -43,8 +43,8 @@
   <img 
     alt="Overview MK1" 
     src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    width="5440"
-    height="4800">
+    width="600"
+    height="530">
 </picture>
 
 
