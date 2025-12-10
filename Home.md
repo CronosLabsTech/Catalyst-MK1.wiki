@@ -33,6 +33,21 @@
 ## Functional Overview
 <img width="600" height="530" alt="image" src="https://github.com/user-attachments/assets/583253ff-303f-4d14-a775-62ed49730af3" />
 
+<picture>
+  <source 
+    media="(prefers-color-scheme: dark)" 
+    srcset="https://github.com/user-attachments/assets/7210fd55-c8af-4838-8fae-00a47d16e9fd">
+  <source 
+    media="(prefers-color-scheme: light)" 
+    srcset="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c">
+  <img 
+    alt="Overview MK1" 
+    src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
+    width="5440"
+    height="4800">
+</picture>
+
+
 ### Specifications
 - **Input Voltage:** 2–6S(see power section for 5/6s use)
 - **Dimensions:** 19 × 29 × 5 mm  
