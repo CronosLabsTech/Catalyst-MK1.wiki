@@ -209,7 +209,7 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ---
 
 ## LED Status Indicators
-| LED Behavior / Operational Mode | Blue | Red |
+| **LED Behavior / Operational Mode** | **Blue** | **Red** |
 | :------------------------------ | :--- | :-- |
 | Radio Pairing Mode              | Blink | Solid |
 | Radio Connected, Normal Use     | Solid | Solid |
