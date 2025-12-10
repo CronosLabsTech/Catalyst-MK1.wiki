@@ -42,7 +42,7 @@
   <img 
     alt="Overview MK1"
     src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    style="max-width: 80%; height: auto;">
+    style="max-width: 60%; height: auto;">
 </picture>
 
 
