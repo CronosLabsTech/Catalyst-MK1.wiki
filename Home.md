@@ -114,9 +114,10 @@ The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested i
 - Drive sides are labeled on the back for reference.
 
 <img
-  src="https://github.com/user-attachments/assets/a5950447-788c-4e63-89cf-d74725bf858a"
+  src="https://github.com/user-attachments/assets/66f26c02-083d-4458-9e69-f5b88d41bfdc"  
   alt="motor_wires"
   style="max-width: 100%; height: auto;">
+
 
 
 ### PWM Outputs
