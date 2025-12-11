@@ -112,6 +112,11 @@ The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested i
 - **Top pads:** Left motor  
 - **Bottom pads:** Right motor  
 - Drive sides are labeled on the back for reference.
+<img
+  src="https://github.com/user-attachments/assets/a5950447-788c-4e63-89cf-d74725bf858a"
+  alt="motor_wires"
+  style="max-width: 100%; height: auto;">
+
 
 ### PWM Outputs
 Two solder pads provide PWM outputs for servos or external ESCs.  
