@@ -137,9 +137,9 @@ Sample wiring diagrams are included later in the manual
 ## Transmitter Binding
 
 - Catalyst enters pairing mode automatically on first power-up (blue flashing LED).  
-- If already paired and no connection within 90s, it re-enters bind mode.  
+- If already paired and no connection within 60s, it re-enters bind mode.  
 - **Solid blue LED** indicates successful connection.
-- **Solid red LED only indicates radio is already paired to a transmitter. Either turn on that controller to bind it to Catalyst, or wait 90 sec to reenter binding mode (blinking blue LED)
+- **Solid red LED** only indicates radio is already paired to a transmitter. Either turn on that controller to bind it to Catalyst, or wait 60 sec to reenter binding mode (blinking blue LED)
 
 ---
 
@@ -196,11 +196,11 @@ Catalyst supports persistent radio configuration.
 
 **To enter configuration mode:**
 1. Turn transmitter **off**.  
-2. Turn receiver **off**.  
-3. Turn receiver **on**.  
+2. Turn Catalyst **off**.  
+3. Turn Catalyst **on**.  
 4. After 5 s, turn transmitter **on**.  
 
-The blue LED blinks at around a 1Hz rate while in configuration mode. Once the drive stick has been moved, the Catalyst will exit configuration mode and enable its outputs.
+The red LED blinks at around a 1Hz rate while in configuration mode. Once the drive stick has been moved, the Catalyst will exit configuration mode and enable its outputs.
 
 ---
 
