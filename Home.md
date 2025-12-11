@@ -103,15 +103,16 @@ Catalyst is able to be used with a wide range of input voltages, but for 5s-6S o
 | 5s* | 21 | 21.75 |
 | 6s** | 25.2 | 26.1 |
 
-<span style="color: orange; font-weight: bold;">
+<font color="orange"><b>
 For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
-</span>
+</b></font>
 
 <br>
 
-<span style="color: red; font-weight: bold;">
+<font color="red"><b>
 For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
-</span>
+</b></font>
+
 
 
 ### Connecting Motors
