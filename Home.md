@@ -103,8 +103,16 @@ Catalyst is able to be used with a wide range of input voltages, but for 5s-6S o
 | 5s* | 21 | 21.75 |
 | 6s** | 25.2 | 26.1 |
 
-### *For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
-### **For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
+<span style="color: orange; font-weight: bold;">
+For 5s usage, an external capacitor and spike absorber are recommended for beetle use and beyond.
+</span>
+
+<br>
+
+<span style="color: red; font-weight: bold;">
+For 6s usage, an external capacitor and spike absorber are required to prevent permanent damage.
+</span>
+
 
 ### Connecting Motors
 The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested in some larger bots.
