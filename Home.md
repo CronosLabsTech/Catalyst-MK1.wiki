@@ -106,13 +106,10 @@ Catalyst is able to be used with a wide range of input voltages, but for 5s-6S o
 > ───────────────────────────────────────────  
 > ⚠️ **5S WARNING**  
 > An external capacitor and spike absorber are recommended for beetle use and beyond.  
-> ───────────────────────────────────────────
-
-> ───────────────────────────────────────────  
+>   
 > 🔥 **6S CRITICAL WARNING**  
 > An external capacitor and spike absorber are required to prevent permanent damage.  
 > ───────────────────────────────────────────
-
 
 
 
