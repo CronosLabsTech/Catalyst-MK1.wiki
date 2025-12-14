@@ -262,7 +262,7 @@ Full details are in the table below, but the most useful things to know are:
 
 - The blue LED will blink rapidly when it's ready to be paired
 - The blue LED will be solid when the Radio is connected
-- The blue LED will blink quickly once, then stay off for a period of time when the radio is bound to a transmitter, but cannot find it (usually the transmitter is turned off)
+- The blue LED will blink quickly once, then stay off for about 1 second when the radio is bound to a transmitter but is disconnect (e.g., transmitter is turned off)
 - The red LED will blink when in config mode and is solid during normal operation
 
 | **LED Behavior / Operational Mode**      | **Blue**                  | **Red**                   | **Example**                                                                 |
