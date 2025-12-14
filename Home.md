@@ -258,16 +258,23 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ## LED Status Indicators
 Catalyst has two status indicators in the form of a red and a blue LED. In general, the blue LED indicates radio status and the red LED indicates power and config status. A blinking red LED corresponds to a config mode (AM32 or radio), and a blinking blue LED means no Tx connected. Both LEDs will be solid when paired and ready. 
 
-| **LED Behavior / Operational Mode** | **Blue** | **Red** | **Example** |
-| :------------------------------        | :---                      | :--                   | :-- |
-| Radio Pairing Mode                     | Quick Blink               | Solid                 | ![Ready For Bind](https://github.com/user-attachments/assets/062f11df-e015-4d15-98c2-12a288656db2) |
-| Radio Pairing Mode + Radio Config Mode | Quick Blink               | Slow Blink            |  |
-| Radio Connected + Radio Config Mode    | Solid                     | Slow Blink            |  |
-| Radio Connected (Normal Use)           | Solid                     | Solid                 |  |
-| Radio Config Change Acknowledged       | Blink N Times<sup>1</sup> | Off                   |  |
-| Radio Disconnected + Radio Config Mode | Quick Blink, Long Off     | Slow Blink            |  |
-| AM32 Config Mode                       | Off                       | Slow Blink            |  |
-| Catalyst Hardware Fault                | Off                       | Quick Blink, Long Off |  |
+Full details are in the table below, but the most useful things to know are:
+
+- The blue LED will blink rapidly when it's ready to be paired
+- The blue LED will be solid when the Radio is connected
+- The blue LED will blink quickly once, then stay off for a period of time when the radio is bound to a transmitter, but cannot find it (usually the transmitter is turned off)
+- The red LED will blink when in config mode and is solid during normal operation
+
+| **LED Behavior / Operational Mode**      | **Blue**                  | **Red**                   | **Example**                                                                 |
+| :-------------------------------------- | :------------------------ | :------------------------ | :-------------------------------------------------------------------------- |
+| Radio Pairing Mode                       | Quick Blink               | Solid                     | <img src="https://github.com/user-attachments/assets/96cf45fc-d1c9-400f-8a3b-a090ec6b7b0d" height="100"> |
+| Radio Pairing Mode + Radio Config Mode   | Quick Blink               | Slow Blink                | <img src="https://github.com/user-attachments/assets/d9c9be0a-7a78-4eb7-a8f4-d94aa55d070d" height="100"> |
+| Radio Connected + Radio Config Mode      | Solid                     | Slow Blink                | <img src="https://github.com/user-attachments/assets/118281b5-8f1f-477a-91ea-ce08c47024e0" height="100"> |
+| Radio Connected (Normal Use)             | Solid                     | Solid                     | <img src="https://github.com/user-attachments/assets/f883ba4b-09eb-4c77-947a-98d9d7323272" height="100"> |
+| Radio Config Change Acknowledged         | Blink $$N$$ Times<sup>1</sup> | Off                       | <img src="https://github.com/user-attachments/assets/ca2201f0-1235-46e6-95ef-4de40eccc29e" height="100"> |
+| Radio Disconnected + Radio Config Mode   | Quick Blink, Long Off     | Slow Blink                | <img src="https://github.com/user-attachments/assets/d25f4dac-b51d-4ba3-8688-4747837c4d7a" height="100"> |
+| AM32 Config Mode                         | Off                       | Slow Blink                | <img src="https://github.com/user-attachments/assets/1d08dba7-64b4-4518-af42-b8c842449387" height="100"> |
+| Catalyst Hardware Fault                  | Off                       | Quick Blink, Long Off     | <img src="https://github.com/user-attachments/assets/04cf2f93-9dfc-4827-bc0a-47610d465b9b" height="100"> |
 
 <sub><sup>1</sup>The blue LED will blink the same number of times you flipped the switch. This is to confirm your choice was registered. In the example gif, the switch was flipped 5 times so the blue LED blinks 5 times.</sub>
 
