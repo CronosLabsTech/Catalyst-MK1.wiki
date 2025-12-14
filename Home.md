@@ -6,38 +6,34 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Catalyst - Dual Brushless ESC \& AFHDS 2A Receiver](#catalyst---dual-brushless-esc--afhds-2a-receiver)
-  - [Table of Contents](#table-of-contents)
-  - [Functional Overview](#functional-overview)
-    - [Specifications](#specifications)
-  - [Liability](#liability)
-  - [Getting Started](#getting-started)
-    - [Powering Catalyst](#powering-catalyst)
-  - [Catalyst Power Configurations](#catalyst-power-configurations)
-    - [Connecting Motors](#connecting-motors)
-    - [PWM Outputs](#pwm-outputs)
-  - [Transmitter Binding](#transmitter-binding)
-  - [Driving Mode](#driving-mode)
-  - [Transmitter Setup](#transmitter-setup)
-  - [Integration Considerations](#integration-considerations)
-  - [Channel Mapping](#channel-mapping)
-  - [Failsafe](#failsafe)
-  - [Radio Configuration Mode](#radio-configuration-mode)
-  - [Configuration Commands](#configuration-commands)
-  - [AM32 Configuration](#am32-configuration)
-  - [LED Status Indicators](#led-status-indicators)
-  - [Software Upgrading](#software-upgrading)
-  - [Troubleshooting](#troubleshooting)
-  - [Acknowledgements](#acknowledgements)
-  - [Sample Wiring Diagrams](#sample-wiring-diagrams)
-    - [Dual Brushless Drive, Single Brushless Weapon Motor](#dual-brushless-drive-single-brushless-weapon-motor)
-    - [Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo](#dual-brushless-drive-brushless-weapon-motor-bec-and-servo)
-  - [Errata](#errata)
-  - [Soldering Catalyst](#soldering-catalyst)
-    - [Secure Catalyst](#secure-catalyst)
-    - [Tin Catalyst Pads and wires](#tin-catalyst-pads-and-wires)
-    - [Soldering the Wires](#soldering-the-wires)
-    - [Next Steps \& Precautions](#next-steps--precautions)
+- [Liability](#liability)
+- [Getting Started](#getting-started)
+  - [Powering Catalyst](#powering-catalyst)
+- [Catalyst Power Configurations](#catalyst-power-configurations)
+  - [Connecting Motors](#connecting-motors)
+  - [PWM Outputs](#pwm-outputs)
+- [Transmitter Binding](#transmitter-binding)
+- [Driving Mode](#driving-mode)
+- [Transmitter Setup](#transmitter-setup)
+- [Integration Considerations](#integration-considerations)
+- [Channel Mapping](#channel-mapping)
+- [Failsafe](#failsafe)
+- [Radio Configuration Mode](#radio-configuration-mode)
+- [Configuration Commands](#configuration-commands)
+- [AM32 Configuration](#am32-configuration)
+- [LED Status Indicators](#led-status-indicators)
+- [Software Upgrading](#software-upgrading)
+- [Troubleshooting](#troubleshooting)
+- [Acknowledgements](#acknowledgements)
+- [Sample Wiring Diagrams](#sample-wiring-diagrams)
+  - [Dual Brushless Drive, Single Brushless Weapon Motor](#dual-brushless-drive-single-brushless-weapon-motor)
+  - [Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo](#dual-brushless-drive-brushless-weapon-motor-bec-and-servo)
+- [Errata](#errata)
+- [Soldering Catalyst](#soldering-catalyst)
+  - [Secure Catalyst](#secure-catalyst)
+  - [Tin Catalyst Pads and wires](#tin-catalyst-pads-and-wires)
+  - [Soldering the Wires](#soldering-the-wires)
+  - [Next Steps & Precautions](#next-steps--precautions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ---
@@ -47,13 +43,13 @@
 <picture>
   <source 
     media="(prefers-color-scheme: dark)" 
-    srcset="images/overview-mk1-dark.webp">
+    srcset="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/overview-mk1-dark.webp">
   <source 
     media="(prefers-color-scheme: light)" 
-    srcset="images/overview-mk1-light.webp"> 
+    srcset="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/overview-mk1-light.webp"> 
   <img 
     alt="Overview MK1"
-    src="images/overview-mk1-dark.webp"
+    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/overview-mk1-dark.webp"
     width="500">
 </picture>
 
@@ -92,13 +88,13 @@ Use the double-sided power input solder pads to connect a 2–6 S LiPo battery p
 
 <img 
   alt="image" 
-  src="images/powering-catalyst-battery-pads.webp"  
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/powering-catalyst-battery-pads.webp"  
   width="500">
 
 
 Weapon ESC power wires can also connect to these pads.
 <img 
-  src="images/powering-catalyst-weapon-esc-wires.webp" 
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/powering-catalyst-weapon-esc-wires.webp" 
   width="500">
 
 
@@ -133,7 +129,7 @@ The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested i
 - Drive sides are labeled on the back for reference.
 
 <img
-  src="images/connecting-motors-motor-wires.webp"  
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/connecting-motors-motor-wires.webp"  
   alt="motor_wires"
   width="500">
 
@@ -277,14 +273,14 @@ Full details are in the table below, but the most useful things to know are:
 
 | **LED Behavior / Operational Mode**      | **Blue**                  | **Red**                   | **Example**                                                                 |
 | :-------------------------------------- | :------------------------ | :------------------------ | :-------------------------------------------------------------------------- |
-| Radio Pairing Mode                       | Quick Blink               | Solid                     | <img src="images/led-radio-pairing-mode.webp" height="100"> |
-| Radio Pairing Mode + Radio Config Mode   | Quick Blink               | Slow Blink                | <img src="images/led-radio-pairing-and-radio-config.webp" height="100"> |
-| Radio Connected + Radio Config Mode      | Solid                     | Slow Blink                | <img src="images/led-radio-connected-and-radio-config.webp" height="100"> |
-| Radio Connected (Normal Use)             | Solid                     | Solid                     | <img src="images/led-radio-connected-normal.webp" height="100"> |
-| Radio Config Change Acknowledged         | Blink *N* Times<sup>1</sup> | Off                       | <img src="images/led-radio-config-change-ack.webp" height="100"> |
-| Radio Disconnected + Radio Config Mode   | Quick Blink, Long Off     | Slow Blink                | <img src="images/led-radio-disconnected-and-radio-config.webp" height="100"> |
-| AM32 Config Mode                         | Off                       | Slow Blink                | <img src="images/led-am32-config-mode.webp" height="100"> |
-| Catalyst Hardware Fault                  | Off                       | Quick Blink, Long Off     | <img src="images/led-hardware-fault.webp" height="100"> |
+| Radio Pairing Mode                       | Quick Blink               | Solid                     | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-mode.webp" height="100"> |
+| Radio Pairing Mode + Radio Config Mode   | Quick Blink               | Slow Blink                | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp" height="100"> |
+| Radio Connected + Radio Config Mode      | Solid                     | Slow Blink                | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp" height="100"> |
+| Radio Connected (Normal Use)             | Solid                     | Solid                     | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-normal.webp" height="100"> |
+| Radio Config Change Acknowledged         | Blink *N* Times<sup>1</sup> | Off                       | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-config-change-ack.webp" height="100"> |
+| Radio Disconnected + Radio Config Mode   | Quick Blink, Long Off     | Slow Blink                | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp" height="100"> |
+| AM32 Config Mode                         | Off                       | Slow Blink                | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-am32-config-mode.webp" height="100"> |
+| Catalyst Hardware Fault                  | Off                       | Quick Blink, Long Off     | <img src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-hardware-fault.webp" height="100"> |
 
 <sub><sup>1</sup>The blue LED will blink the same number of times you flipped the switch. This is to confirm your choice was registered. In the example gif, the switch was flipped 5 times so the blue LED blinks 5 times.</sub>
 
@@ -313,7 +309,7 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 ### Dual Brushless Drive, Single Brushless Weapon Motor
 <img 
   alt="image" 
-  src="images/wiring-dual-drive-single-weapon.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/wiring-dual-drive-single-weapon.webp"
   width="100%">
 
 
@@ -321,7 +317,7 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 
 <img 
   alt="image" 
-  src="images/wiring-dual-drive-weapon-bec-servo.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/wiring-dual-drive-weapon-bec-servo.webp"
   width="100%">
 
 
@@ -339,7 +335,7 @@ Some basic info on how to be successful when soldering Catalyst and other combat
 It is important to secure what you're soldering to avoid being burned or damaging parts. If using an alligator-clip style holder, please clamp it to the FET/CAP potion of the board, and not over the passives and ICs. These parts are larger and more secure to take a bit of firm pressure. Clips that are too strong could still damage catalyst, proceed with caution.
 
 <img
-  src="images/20251209_232815.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_232815.webp"
   alt="20251209_232815"
   width="500">
 
@@ -347,22 +343,22 @@ It is important to secure what you're soldering to avoid being burned or damagin
 Catalyst has a high thermal mass and it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first! Apply a generous amount of solder to all pads you intend to use. Trim exposed wire lengths to be similar to pad length to avoid excess shorting risks.
 
 <img
-  src="images/20251209_233037.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233037.webp"
   alt="20251209_233037"
   width="500">
 
 <img
-  src="images/20251209_233153.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233153.webp"
   alt="20251209_233153"
   width="500">
 
 <img
-  src="images/20251209_233731.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233731.webp"
   alt="20251209_233731"
   width="500">
 
 <img
-  src="images/20251209_233410.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233410.webp"
   alt="20251209_233410"
   width="500">
 
@@ -374,28 +370,28 @@ Some examples of fully soldered joints(leaded solder, no clean flux), minimized 
 The battery and switch wires.
 
 <img
-  src="images/20251209_233232.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233232.webp"
   alt="20251209_233232"
   width="500">
 
 The weapon ESC wires
 
 <img
-  src="images/20251209_233441.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233441.webp"
   alt="20251209_233441"
   width="500">
 
 The drive motor wires
 
 <img
-  src="images/20251209_233834.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233834.webp"
   alt="20251209_233834"
   width="500">
 
 The weapon ESC signal wire
 
 <img
-  src="images/20251209_234043.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234043.webp"
   alt="20251209_234043"
   width="500">
 
@@ -408,12 +404,12 @@ It's important to test your hardware before sealing everything up with tape.
 5. Once you've validated all electrical functionality, you can insulate your solder joints in a number of ways. The easiest I've found is just applying some kapton or similar tape.
 
 <img
-  src="images/20251209_234154.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234154.webp"
   alt="20251209_234154"
   width="500">
 
 <img
-  src="images/20251209_234206.webp"
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234206.webp"
   alt="20251209_234206"
   width="500">
 
