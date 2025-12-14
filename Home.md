@@ -3,15 +3,13 @@
 ---
 
 ## Table of Contents
-- [Functional Overview](#functional-overview)
-- [Safety](#safety)
-  - [Electrical Hazards](#electrical-hazards)
-  - [Fire Risk](#fire-risk)
-  - [Mechanical Hazards](#mechanical-hazards)
-  - [Chemical and Material Safety](#chemical-and-material-safety)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
 - [Liability](#liability)
 - [Getting Started](#getting-started)
   - [Powering Catalyst](#powering-catalyst)
+- [Catalyst Power Configurations](#catalyst-power-configurations)
   - [Connecting Motors](#connecting-motors)
   - [PWM Outputs](#pwm-outputs)
 - [Transmitter Binding](#transmitter-binding)
@@ -23,11 +21,21 @@
 - [Radio Configuration Mode](#radio-configuration-mode)
 - [Configuration Commands](#configuration-commands)
 - [AM32 Configuration](#am32-configuration)
+- [LED Status Indicators](#led-status-indicators)
+- [Software Upgrading](#software-upgrading)
 - [Troubleshooting](#troubleshooting)
 - [Acknowledgements](#acknowledgements)
 - [Sample Wiring Diagrams](#sample-wiring-diagrams)
+  - [Dual Brushless Drive, Single Brushless Weapon Motor](#dual-brushless-drive-single-brushless-weapon-motor)
+  - [Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo](#dual-brushless-drive-brushless-weapon-motor-bec-and-servo)
 - [Errata](#errata)
+- [Soldering Catalyst](#soldering-catalyst)
+  - [Secure Catalyst](#secure-catalyst)
+  - [Tin Catalyst Pads and wires](#tin-catalyst-pads-and-wires)
+  - [Soldering the Wires](#soldering-the-wires)
+  - [Next Steps & Precautions](#next-steps--precautions)
 
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ---
 
 ## Functional Overview
@@ -35,15 +43,14 @@
 <picture>
   <source 
     media="(prefers-color-scheme: dark)" 
-    srcset="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c">
+    srcset="images/overview-mk1-dark.webp">
   <source 
     media="(prefers-color-scheme: light)" 
-    srcset="https://github.com/user-attachments/assets/7210fd55-c8af-4838-8fae-00a47d16e9fd"> 
+    srcset="images/overview-mk1-light.webp"> 
   <img 
     alt="Overview MK1"
-    src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    width="500px"
-    height="auto">
+    src="images/overview-mk1-dark.webp"
+    width="500">
 </picture>
 
 
@@ -81,29 +88,28 @@ Use the double-sided power input solder pads to connect a 2–6 S LiPo battery p
 
 <img 
   alt="image" 
-  src="https://github.com/user-attachments/assets/8ea9cea2-caec-497d-be5e-4a1538accdbe"  
-  width="500px"
-  height="auto">
+  src="images/powering-catalyst-battery-pads.webp"  
+  width="500">
 
 
 Weapon ESC power wires can also connect to these pads.
 <img 
-  src="https://github.com/user-attachments/assets/2b23b430-5f94-4555-836a-90603e1adcd6" 
-  style="max-width: 100%; width: 100%; height: auto;">
+  src="images/powering-catalyst-weapon-esc-wires.webp" 
+  width="500">
 
 
 Catalyst is able to be used with a wide range of input voltages, but for 5s-6S operation, special care must be taken to prevent damage from transient voltage spikes generated from weapon systems.
 
-# Catalyst Power Configurations
+## Catalyst Power Configurations
 
 | **Cell Count** | **Standard** | **HV** |
 | :------------- | :----------- | :----- |
-| 1s | 4.20 | 4.35 |
-| 2s | 8.4 | 8.7 |
-| 3s | 12.6 | 13.05 |
-| 4s | 16.8 | 17.4 |
-| 5s* | 21 | 21.75 |
-| 6s** | 25.2 | 26.1 |
+| 1s   | 4.20 | 4.35 |
+| 2s   | 8.4 | 8.7 |
+| 3s   | 12.6 | 13.05 |
+| 4s   | 16.8 | 17.4 |
+| 5s ⚠️ | 21 | 21.75 |
+| 6s 🔥 | 25.2 | 26.1 |
 
 > ───────────────────────────────────────────  
 > ⚠️ **5S WARNING**  
@@ -123,9 +129,9 @@ The AM32 ESC design is well suited for 1lb and 3lb robots, but has been tested i
 - Drive sides are labeled on the back for reference.
 
 <img
-  src="https://github.com/user-attachments/assets/66f26c02-083d-4458-9e69-f5b88d41bfdc"  
+  src="images/connecting-motors-motor-wires.webp"  
   alt="motor_wires"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 
 
@@ -267,14 +273,14 @@ Full details are in the table below, but the most useful things to know are:
 
 | **LED Behavior / Operational Mode**      | **Blue**                  | **Red**                   | **Example**                                                                 |
 | :-------------------------------------- | :------------------------ | :------------------------ | :-------------------------------------------------------------------------- |
-| Radio Pairing Mode                       | Quick Blink               | Solid                     | <img src="https://github.com/user-attachments/assets/96cf45fc-d1c9-400f-8a3b-a090ec6b7b0d" height="100"> |
-| Radio Pairing Mode + Radio Config Mode   | Quick Blink               | Slow Blink                | <img src="https://github.com/user-attachments/assets/d9c9be0a-7a78-4eb7-a8f4-d94aa55d070d" height="100"> |
-| Radio Connected + Radio Config Mode      | Solid                     | Slow Blink                | <img src="https://github.com/user-attachments/assets/118281b5-8f1f-477a-91ea-ce08c47024e0" height="100"> |
-| Radio Connected (Normal Use)             | Solid                     | Solid                     | <img src="https://github.com/user-attachments/assets/f883ba4b-09eb-4c77-947a-98d9d7323272" height="100"> |
-| Radio Config Change Acknowledged         | Blink $$N$$ Times<sup>1</sup> | Off                       | <img src="https://github.com/user-attachments/assets/ca2201f0-1235-46e6-95ef-4de40eccc29e" height="100"> |
-| Radio Disconnected + Radio Config Mode   | Quick Blink, Long Off     | Slow Blink                | <img src="https://github.com/user-attachments/assets/d25f4dac-b51d-4ba3-8688-4747837c4d7a" height="100"> |
-| AM32 Config Mode                         | Off                       | Slow Blink                | <img src="https://github.com/user-attachments/assets/1d08dba7-64b4-4518-af42-b8c842449387" height="100"> |
-| Catalyst Hardware Fault                  | Off                       | Quick Blink, Long Off     | <img src="https://github.com/user-attachments/assets/04cf2f93-9dfc-4827-bc0a-47610d465b9b" height="100"> |
+| Radio Pairing Mode                       | Quick Blink               | Solid                     | <img src="images/led-radio-pairing-mode.webp" height="100"> |
+| Radio Pairing Mode + Radio Config Mode   | Quick Blink               | Slow Blink                | <img src="images/led-radio-pairing-and-radio-config.webp" height="100"> |
+| Radio Connected + Radio Config Mode      | Solid                     | Slow Blink                | <img src="images/led-radio-connected-and-radio-config.webp" height="100"> |
+| Radio Connected (Normal Use)             | Solid                     | Solid                     | <img src="images/led-radio-connected-normal.webp" height="100"> |
+| Radio Config Change Acknowledged         | Blink *N* Times<sup>1</sup> | Off                       | <img src="images/led-radio-config-change-ack.webp" height="100"> |
+| Radio Disconnected + Radio Config Mode   | Quick Blink, Long Off     | Slow Blink                | <img src="images/led-radio-disconnected-and-radio-config.webp" height="100"> |
+| AM32 Config Mode                         | Off                       | Slow Blink                | <img src="images/led-am32-config-mode.webp" height="100"> |
+| Catalyst Hardware Fault                  | Off                       | Quick Blink, Long Off     | <img src="images/led-hardware-fault.webp" height="100"> |
 
 <sub><sup>1</sup>The blue LED will blink the same number of times you flipped the switch. This is to confirm your choice was registered. In the example gif, the switch was flipped 5 times so the blue LED blinks 5 times.</sub>
 
@@ -303,16 +309,16 @@ Catalyst is set up so that users can update MCU firmware. Soldering an AM32 prog
 ### Dual Brushless Drive, Single Brushless Weapon Motor
 <img 
   alt="image" 
-  src="https://github.com/user-attachments/assets/f55bcba3-3168-4386-85a6-ef20f4774891"
-  style="max-width: 100%; width: 100%; height: auto;">
+  src="images/wiring-dual-drive-single-weapon.webp"
+  width="100%">
 
 
 ### Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo
 
 <img 
   alt="image" 
-  src="https://github.com/user-attachments/assets/7f9e26ab-245b-4ee1-8ef5-ea7de1478426"
-  style="max-width: 100%; width: 100%; height: auto;">
+  src="images/wiring-dual-drive-weapon-bec-servo.webp"
+  width="100%">
 
 
 ---
@@ -329,32 +335,32 @@ Some basic info on how to be successful when soldering Catalyst and other combat
 It is important to secure what you're soldering to avoid being burned or damaging parts. If using an alligator-clip style holder, please clamp it to the FET/CAP potion of the board, and not over the passives and ICs. These parts are larger and more secure to take a bit of firm pressure. Clips that are too strong could still damage catalyst, proceed with caution.
 
 <img
-  src=https://github.com/user-attachments/assets/1ba49e4b-e121-46dd-b06b-a1aebbdf5038
+  src="images/20251209_232815.webp"
   alt="20251209_232815"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 ### Tin Catalyst Pads and wires
 Catalyst has a high thermal mass and it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. For best soldering results, tin your pads and wires first! Apply a generous amount of solder to all pads you intend to use. Trim exposed wire lengths to be similar to pad length to avoid excess shorting risks.
 
 <img
-  src="https://github.com/user-attachments/assets/fd7c8974-e6e0-48ad-9bdb-53c5e52051d5"
+  src="images/20251209_233037.webp"
   alt="20251209_233037"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 <img
-  src="https://github.com/user-attachments/assets/74c81880-fe3a-4b47-aa4b-1d2b00619f71"
+  src="images/20251209_233153.webp"
   alt="20251209_233153"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 <img
-  src="https://github.com/user-attachments/assets/24df8110-8c05-47ea-aa72-8faffef8e1b3"
+  src="images/20251209_233731.webp"
   alt="20251209_233731"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 <img
-  src="https://github.com/user-attachments/assets/8d264275-ec33-4058-86b5-0c5296d85fc7"
+  src="images/20251209_233410.webp"
   alt="20251209_233410"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 ### Soldering the Wires
 With the wires and pads tinned, all you have to do now is hold each wire to the pad, and heat it up with your soldering iron. Add flux if your solder is having a hard time flowing. You may also need to increase your heat if you're not fully melting the solder.
@@ -363,27 +369,27 @@ Some examples of fully soldered joints(leaded solder, no clean flux), minimized 
 
 The battery and switch wires.
 <img
-  src="https://github.com/user-attachments/assets/9ad91e03-3fa1-4915-953f-215b41742c57"
+  src="images/20251209_233232.webp"
   alt="20251209_233232"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 The weapon ESC wires
 <img
-  src="https://github.com/user-attachments/assets/88b4e592-f562-4565-95ad-fbfddf73815c"
+  src="images/20251209_233441.webp"
   alt="20251209_233441"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 The drive motor wires
 <img
-  src="https://github.com/user-attachments/assets/dce17b6e-264c-40c0-9241-59839f6ed8bc"
+  src="images/20251209_233834.webp"
   alt="20251209_233834"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 The weapon ESC signal wire
 <img
-  src="https://github.com/user-attachments/assets/94c2529a-c473-4264-a737-eb3c33092d7b"
+  src="images/20251209_234043.webp"
   alt="20251209_234043"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 ### Next Steps & Precautions
 It's important to test your hardware before sealing everything up with tape. 
@@ -394,12 +400,12 @@ It's important to test your hardware before sealing everything up with tape.
 5. Once you've validated all electrical functionality, you can insulate your solder joints in a number of ways. The easiest I've found is just applying some kapton or similar tape.
 
 <img
-  src="https://github.com/user-attachments/assets/1e602bbe-0bc6-4128-a2f3-87dfe84d5b0b"
+  src="images/20251209_234154.webp"
   alt="20251209_234154"
-  style="max-width: 100%; height: auto;">
+  width="500">
 
 <img
-  src="https://github.com/user-attachments/assets/9e373f8d-8f89-4ff9-9897-99316c227a2f"
+  src="images/20251209_234206.webp"
   alt="20251209_234206"
-  style="max-width: 100%; height: auto;">
+  width="500">
 

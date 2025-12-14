@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(git rev-parse --show-toplevel)"
+cd "$repo_root"
+
+target_file="Home.md"
+doctoc_args=(--github --update-only --minlevel 2 --notitle)
+
+if [[ ! -f "$target_file" ]]; then
+  echo "pre-commit: $target_file not found at repo root." >&2
+  exit 1
+fi
+
+doctoc_path="$(command -v doctoc || true)"
+if [[ -z "$doctoc_path" ]]; then
+  echo "pre-commit: doctoc not found in PATH." >&2
+  echo "  - Install: npm i -g doctoc" >&2
+  exit 1
+fi
+
+tmp_dir="$(mktemp -d)"
+cleanup() {
+  rm -rf "$tmp_dir"
+}
+trap cleanup EXIT
+
+tmp_file="$tmp_dir/$target_file"
+cp -f -- "$target_file" "$tmp_file"
+
+(cd "$tmp_dir" && "$doctoc_path" "${doctoc_args[@]}" "$target_file" >/dev/null)
+
+if ! cmp -s -- "$target_file" "$tmp_file"; then
+  echo "pre-commit: $target_file TOC is out of date." >&2
+  echo "Run this, review the diff, then re-commit:" >&2
+  echo "  doctoc ${doctoc_args[*]} $target_file" >&2
+  exit 1
+fi
