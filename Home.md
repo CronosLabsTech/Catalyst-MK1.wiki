@@ -6,34 +6,38 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Liability](#liability)
-- [Getting Started](#getting-started)
-  - [Powering Catalyst](#powering-catalyst)
-- [Catalyst Power Configurations](#catalyst-power-configurations)
-  - [Connecting Motors](#connecting-motors)
-  - [PWM Outputs](#pwm-outputs)
-- [Transmitter Binding](#transmitter-binding)
-- [Driving Mode](#driving-mode)
-- [Transmitter Setup](#transmitter-setup)
-- [Integration Considerations](#integration-considerations)
-- [Channel Mapping](#channel-mapping)
-- [Failsafe](#failsafe)
-- [Radio Configuration Mode](#radio-configuration-mode)
-- [Configuration Commands](#configuration-commands)
-- [AM32 Configuration](#am32-configuration)
-- [LED Status Indicators](#led-status-indicators)
-- [Software Upgrading](#software-upgrading)
-- [Troubleshooting](#troubleshooting)
-- [Acknowledgements](#acknowledgements)
-- [Sample Wiring Diagrams](#sample-wiring-diagrams)
-  - [Dual Brushless Drive, Single Brushless Weapon Motor](#dual-brushless-drive-single-brushless-weapon-motor)
-  - [Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo](#dual-brushless-drive-brushless-weapon-motor-bec-and-servo)
-- [Errata](#errata)
-- [Soldering Catalyst](#soldering-catalyst)
-  - [Secure Catalyst](#secure-catalyst)
-  - [Tin Catalyst Pads and wires](#tin-catalyst-pads-and-wires)
-  - [Soldering the Wires](#soldering-the-wires)
-  - [Next Steps & Precautions](#next-steps--precautions)
+- [Catalyst - Dual Brushless ESC \& AFHDS 2A Receiver](#catalyst---dual-brushless-esc--afhds-2a-receiver)
+  - [Table of Contents](#table-of-contents)
+  - [Functional Overview](#functional-overview)
+    - [Specifications](#specifications)
+  - [Liability](#liability)
+  - [Getting Started](#getting-started)
+    - [Powering Catalyst](#powering-catalyst)
+  - [Catalyst Power Configurations](#catalyst-power-configurations)
+    - [Connecting Motors](#connecting-motors)
+    - [PWM Outputs](#pwm-outputs)
+  - [Transmitter Binding](#transmitter-binding)
+  - [Driving Mode](#driving-mode)
+  - [Transmitter Setup](#transmitter-setup)
+  - [Integration Considerations](#integration-considerations)
+  - [Channel Mapping](#channel-mapping)
+  - [Failsafe](#failsafe)
+  - [Radio Configuration Mode](#radio-configuration-mode)
+  - [Configuration Commands](#configuration-commands)
+  - [AM32 Configuration](#am32-configuration)
+  - [LED Status Indicators](#led-status-indicators)
+  - [Software Upgrading](#software-upgrading)
+  - [Troubleshooting](#troubleshooting)
+  - [Acknowledgements](#acknowledgements)
+  - [Sample Wiring Diagrams](#sample-wiring-diagrams)
+    - [Dual Brushless Drive, Single Brushless Weapon Motor](#dual-brushless-drive-single-brushless-weapon-motor)
+    - [Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo](#dual-brushless-drive-brushless-weapon-motor-bec-and-servo)
+  - [Errata](#errata)
+  - [Soldering Catalyst](#soldering-catalyst)
+    - [Secure Catalyst](#secure-catalyst)
+    - [Tin Catalyst Pads and wires](#tin-catalyst-pads-and-wires)
+    - [Soldering the Wires](#soldering-the-wires)
+    - [Next Steps \& Precautions](#next-steps--precautions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ---
@@ -93,6 +97,7 @@ Use the double-sided power input solder pads to connect a 2–6 S LiPo battery p
 
 
 Weapon ESC power wires can also connect to these pads.
+
 <img 
   src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/powering-catalyst-weapon-esc-wires.webp" 
   width="500">
