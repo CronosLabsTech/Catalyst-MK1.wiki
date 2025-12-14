@@ -42,7 +42,8 @@
   <img 
     alt="Overview MK1"
     src="https://github.com/user-attachments/assets/d1989c24-7ffd-4fc4-a024-70bbd3f5037c"
-    style="max-width: 60%; height: auto;">
+    width="500px"
+    height="auto">
 </picture>
 
 
@@ -81,7 +82,8 @@ Use the double-sided power input solder pads to connect a 2–6 S LiPo battery p
 <img 
   alt="image" 
   src="https://github.com/user-attachments/assets/8ea9cea2-caec-497d-be5e-4a1538accdbe"  
-  style="max-width: 100%; width: 100%; height: auto;">
+  width="500px"
+  height="auto">
 
 
 Weapon ESC power wires can also connect to these pads.
@@ -216,12 +218,18 @@ Wait 2 s after pulses; blue LED blinks to confirm.
 | 3 | Toggle invert right-hand drive channel | Not inverted |
 | 4 | Toggle invert weapon channel 3 | Not inverted |
 | 5 | Reset configuration (keep bind settings) | — |
-| 6 | Toggle mixing (Ch 1 & 2 become L/R) | Mixing disabled |
+| 6 | Toggle mixing<sup>1</sup> | Mixing disabled |
 | 7 | Factory reset (includes transmitter binding) | — |
 | 8 | Swap channels 3 & 4 | Ch 3 → PWM 1 / Ch 4 → PWM 2 |
-| 9 | Toggle AM32 Configuration | AM32 Configuration enabled(see below) |
-| 10 | Toggle xxxxxxxxxxxxxxx
-| 11 | Toggle servo stretching | Disabled |
+| 9 | Toggle AM32 Configurability | Enabled, see [AM32 Configuration](#am32-configuration) |
+| 10 | Toggle servo stretching<sup>2</sup> | Disabled |
+| 11 | Toggle full steering sensitivity<sup>3</sup> | Disabled |
+
+<sub><sup>1</sup>Combines throttle and steering for arcade-style drive. Applies exponential curve for smoother control. Disable if your transmitter already mixes channels or your drive system requires independent control.</sub>
+
+<sub><sup>2</sup>Doubles the servo output range by stretching pulses from the standard 1000–2000µs to 500–2500µs (centered at 1500µs). Useful for servos or ESCs that support extended range, giving finer control or more travel.</sub>
+
+<sub><sup>3</sup>When full steering sensitivity is disabled, steering input is halved to reduce turn speed and improve control. Enable for full 100% steering response—useful for robots that need aggressive turning or have naturally sluggish steering. Has no effect if mixing is disabled. </sub>
 
 ---
 
@@ -248,13 +256,20 @@ Note: If your weapon ESC or servo seems to trigger AM32 configuration mode unint
 ---
 
 ## LED Status Indicators
-| **LED Behavior / Operational Mode** | **Blue** | **Red** |
-| :------------------------------ | :--- | :-- |
-| Radio Pairing Mode              | Blink | Solid |
-| Radio Connected, Normal Use     | Solid | Solid |
-| Radio Config Mode               | Solid | Blink |
-| AM32 Config Mode                | Off | Blink |
-| Catalyst RX issue               | Off | Slow blink |
+Catalyst has two status indicators in the form of a red and a blue LED. In general, the blue LED indicates radio status and the red LED indicates power and config status. A blinking red LED corresponds to a config mode (AM32 or radio), and a blinking blue LED means no Tx connected. Both LEDs will be solid when paired and ready. 
+
+| **LED Behavior / Operational Mode** | **Blue** | **Red** | **Example** |
+| :------------------------------        | :---                      | :--                   | :-- |
+| Radio Pairing Mode                     | Quick Blink               | Solid                 | ![Ready For Bind](https://github.com/user-attachments/assets/062f11df-e015-4d15-98c2-12a288656db2) |
+| Radio Pairing Mode + Radio Config Mode | Quick Blink               | Slow Blink            |  |
+| Radio Connected + Radio Config Mode    | Solid                     | Slow Blink            |  |
+| Radio Connected (Normal Use)           | Solid                     | Solid                 |  |
+| Radio Config Change Acknowledged       | Blink N Times<sup>1</sup> | Off                   |  |
+| Radio Disconnected + Radio Config Mode | Quick Blink, Long Off     | Slow Blink            |  |
+| AM32 Config Mode                       | Off                       | Slow Blink            |  |
+| Catalyst Hardware Fault                | Off                       | Quick Blink, Long Off |  |
+
+<sub><sup>1</sup>The blue LED will blink the same number of times you flipped the switch. This is to confirm your choice was registered. In the example gif, the switch was flipped 5 times so the blue LED blinks 5 times.</sub>
 
 
 
