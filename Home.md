@@ -58,7 +58,7 @@
 ### Specifications
 - **Input Voltage:** 2–6S(see power section for 5/6s use)
 - **Dimensions:** 19 × 29 × 5 mm  
-- **Weight:** 6 g  
+- **Weight:** 4 g  
 - **Antenna:** Compact 2.4 GHz chip antenna  
 - **Pads:** Castellated for easier soldering  
 - **Equivalent Components:** 45 A ESCs  
