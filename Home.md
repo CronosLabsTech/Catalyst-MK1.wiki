@@ -120,14 +120,12 @@ Two solder pads provide PWM outputs for servos or external ESCs. These outputs a
 On first power-up, Catalyst enters binding mode automatically (blue LED blinking, see below). Follow your transmitter’s instructions to bind to a new receiver.  
 > **NOTE:** After 5 seconds with no transmitter connected, Catalyst enters **radio configuration mode**. The **red LED indicates configuration mode only**; **radio/binding status is exclusively indicated by the blue LED**. If the **blue LED is blinking rapidly** (as shown below), Catalyst is still searching for a transmitter to bind. See [Radio Configuration Mode](#radio-configuration-mode) for details.
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-mode.webp"
-    alt="After 120s, ready to re-bind">
-  <div>
-    <sub><i>Radio pairing mode</i></sub>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-mode.webp"
+  alt="After 120s, ready to re-bind">
+<div>
+  <sub><i>Radio pairing mode</i></sub>
+</div>
 
 #### Driving Mode
 If the transmitter connects while in configuration mode (i.e., after 5s, red LED blinking), move the drive stick and the motors will arm.
@@ -138,24 +136,20 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
 <table cellspacing="12" cellpadding="0">
   <tr>
     <td align="center" width="150">
-      <figure>
-        <img
-          src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but no transmitter connected">
-        <div>
-          <sub><i>Already paired, but no transmitter connected</i></sub>
-        </div>
-      </figure>
+      <img
+        src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
+        alt="Already paired, but no transmitter connected">
+      <div>
+        <sub><i>Already paired, but no transmitter connected</i></sub>
+      </div>
     </td>
     <td align="center" width="150">
-      <figure>
-        <img
-          src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp"
-          alt="After 120s, ready to re-bind">
-        <div>
-          <sub><i>After 120s, ready to re-bind</i></sub>
-        </div>
-      </figure>
+      <img
+        src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp"
+        alt="After 120s, ready to re-bind">
+      <div>
+        <sub><i>After 120s, ready to re-bind</i></sub>
+      </div>
     </td>
   </tr>
 </table>
@@ -208,24 +202,20 @@ The images below shows Catalyst in radio configuration mode for both transmitter
 <table cellspacing="12" cellpadding="0">
   <tr>
     <td align="center" width="150">
-      <figure>
-        <img
-          src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but cannot find transmitter">
-        <div>
-          <sub><i>In config mode, waiting for transmitter</i></sub>
-        </div>
-      </figure>
+      <img
+        src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
+        alt="Already paired, but cannot find transmitter">
+      <div>
+        <sub><i>In config mode, waiting for transmitter</i></sub>
+      </div>
     </td>
     <td align="center" width="150">
-      <figure>
-        <img
-          src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
-          alt="After 120s, ready to re-bind">
-        <div>
-          <sub><i>In config mode, transmitter connected</i></sub>
-        </div>
-      </figure>
+      <img
+        src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
+        alt="After 120s, ready to re-bind">
+      <div>
+        <sub><i>In config mode, transmitter connected</i></sub>
+      </div>
     </td>
   </tr>
 </table>
@@ -234,14 +224,12 @@ The images below shows Catalyst in radio configuration mode for both transmitter
 
 To exit configuration mode, move the drive stick. Catalyst will exit configuration mode and enable its drivers. The red LED will turn solid, indicating normal operation.
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-normal.webp"
-    alt="After 120s, ready to re-bind">
-  <div>
-    <sub><i>Status LEDs when connected and armed</i></sub>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-normal.webp"
+  alt="After 120s, ready to re-bind">
+<div>
+  <sub><i>Status LEDs when connected and armed</i></sub>
+</div>
 
 ### Configuration Commands
 
@@ -393,46 +381,40 @@ It is important to secure what you're soldering to avoid being burned or damagin
 
 Catalyst has a high thermal mass and it is important to use enough heat to fully melt the solder, but not too much to cause damage to the solder pads or wiring. **For best soldering results, tin your pads and wires first!** Apply a generous amount of solder to all pads you intend to use. Trim exposed wire lengths to be similar to pad length to avoid excess shorting risks.
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233037.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>Properly tinned pads</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233037.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>Properly tinned pads</i>
+</div>
+<br>
 
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233153.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>Properly tinned battery wires</i>
+</div>  
+<br>
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233153.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>Properly tinned battery wires</i>
-  </div>
-</figure>  
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233731.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>Properly tinned wires closeup</i>
+</div>
+<br>
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233731.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>Properly tinned wires closeup</i>
-  </div>
-</figure>
-
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233410.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>Properly tinned motor wires</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233410.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>Properly tinned motor wires</i>
+</div>
 
 ### 3. Soldering the Wires
 
@@ -440,45 +422,40 @@ With the wires and pads tinned, all you have to do now is hold each wire to the 
 
 Some examples of correctly soldered joints (leaded solder, no clean flux), with minimized conductor exposure from each wire.
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233232.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>The battery and switch wires</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233232.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>The battery and switch wires</i>
+</div>
+<br>
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233441.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>The weapon ESC wires</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233441.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>The weapon ESC wires</i>
+</div>
+<br>
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233834.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>The drive motor wires</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233834.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>The drive motor wires</i>
+</div>
+<br>
 
-<figure>
-  <img
-    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234043.webp"
-    alt="Properly tinned pads"
-    width="500">
-  <div>
-    <i>The weapon ESC signal wire</i>
-  </div>
-</figure>
+<img
+  src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234043.webp"
+  alt="Properly tinned pads"
+  width="500">
+<div>
+  <i>The weapon ESC signal wire</i>
+</div>
 
 ### 4. Next Steps & Precautions
 
@@ -498,7 +475,7 @@ It's important to test your hardware before sealing everything up with tape.
   src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234206.webp"
   alt="20251209_234206"
   width="500">
-
+  
 <!-- Add back when needed -->
 <!-- ## Errata -->
 
