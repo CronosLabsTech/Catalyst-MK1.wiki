@@ -124,9 +124,9 @@ On first power-up, Catalyst enters binding mode automatically (blue LED blinking
   <img
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-mode.webp"
     alt="After 120s, ready to re-bind">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <sub><i>Radio pairing mode</i></sub>
-  </figcaption>
+  </div>
 </figure>
 
 #### Driving Mode
@@ -142,9 +142,9 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
           alt="Already paired, but no transmitter connected">
-        <figcaption style="margin: 0;">
+        <div style="margin: 0; text-align: center;">
           <sub><i>Already paired, but no transmitter connected</i></sub>
-        </figcaption>
+        </div>
       </figure>
     </td>
     <td align="center" style="width: 150px; padding: 0 20px;">
@@ -152,9 +152,9 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp"
           alt="After 120s, ready to re-bind">
-        <figcaption style="margin: 0;">
+        <div style="margin: 0; text-align: center;">
           <sub><i>After 120s, ready to re-bind</i></sub>
-        </figcaption>
+        </div>
       </figure>
     </td>
   </tr>
@@ -211,22 +211,20 @@ The images below shows Catalyst in radio configuration mode for both transmitter
       <figure style="margin: 0;">
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but cannot find transmitter"
-          style="display:block; margin:0 auto;">
-        <figcaption style="margin: 0; display:block; width:100%; text-align:center;">
+          alt="Already paired, but cannot find transmitter">
+        <div style="margin-top: 0em; text-align: center;">
           <sub><i>In config mode, waiting for transmitter</i></sub>
-        </figcaption>
+        </div>
       </figure>
     </td>
     <td align="center" style="width: 150px; padding: 0 20px;">
       <figure style="margin: 0;">
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
-          alt="After 120s, ready to re-bind"
-          style="display:block; margin:0 auto;">
-        <figcaption style="margin: 0; display:block; width:100%; text-align:center;">
+          alt="After 120s, ready to re-bind">
+        <div style="margin-top: 0em; text-align: center;">
           <sub><i>In config mode, transmitter connected</i></sub>
-        </figcaption>
+        </div>
       </figure>
     </td>
   </tr>
@@ -240,9 +238,9 @@ To exit configuration mode, move the drive stick. Catalyst will exit configurati
   <img
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-normal.webp"
     alt="After 120s, ready to re-bind">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <sub><i>Status LEDs when connected and armed</i></sub>
-  </figcaption>
+  </div>
 </figure>
 
 ### Configuration Commands
@@ -400,9 +398,9 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233037.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>Properly tinned pads</i>
-  </figcaption>
+  </div>
 </figure>
 
 <figure style="margin: 0 0 2em 0;">
@@ -410,9 +408,9 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233153.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>Properly tinned battery wires</i>
-  </figcaption>
+  </div>
 </figure>
 
 <figure style="margin: 0 0 2em 0;">
@@ -420,9 +418,9 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233731.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>Properly tinned wires closeup</i>
-  </figcaption>
+  </div>
 </figure>
 
 <figure style="margin: 0 0 2em 0;">
@@ -430,9 +428,9 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233410.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>Properly tinned motor wires</i>
-  </figcaption>
+  </div>
 </figure>
 
 ### 3. Soldering the Wires
@@ -446,9 +444,9 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233232.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>The battery and switch wires</i>
-  </figcaption>
+  </div>
 </figure>
 
 <figure style="margin: 0 0 2em 0;">
@@ -456,19 +454,19 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233441.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>The weapon ESC wires</i>
-  </figcaption>
+  </div>
 </figure>
 
-<figure style="margin: 0 0 2em 0;">
+<figure style="margin: 0 0 2em 0">
   <img
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_233834.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>The drive motor wires</i>
-  </figcaption>
+  </div>
 </figure>
 
 <figure style="margin: 0 0 2em 0;">
@@ -476,9 +474,9 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_234043.webp"
     alt="Properly tinned pads"
     width="500">
-  <figcaption style="margin-top: 0em;">
+  <div style="margin-top: 0em; text-align: center;">
     <i>The weapon ESC signal wire</i>
-  </figcaption>
+  </div>
 </figure>
 
 ### 4. Next Steps & Precautions
