@@ -402,7 +402,7 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     <i>Properly tinned pads</i>
   </div>
 </figure>
-
+<br>
 
 <figure>
   <img
@@ -413,6 +413,7 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     <i>Properly tinned battery wires</i>
   </div>
 </figure>  
+<br>
 
 <figure>
   <img
@@ -423,6 +424,7 @@ Catalyst has a high thermal mass and it is important to use enough heat to fully
     <i>Properly tinned wires closeup</i>
   </div>
 </figure>
+<br>
 
 <figure>
   <img
@@ -449,6 +451,7 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     <i>The battery and switch wires</i>
   </div>
 </figure>
+<br>
 
 <figure>
   <img
@@ -459,6 +462,7 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     <i>The weapon ESC wires</i>
   </div>
 </figure>
+<br>
 
 <figure>
   <img
@@ -469,6 +473,7 @@ Some examples of correctly soldered joints (leaded solder, no clean flux), with 
     <i>The drive motor wires</i>
   </div>
 </figure>
+<br>
 
 <figure>
   <img
