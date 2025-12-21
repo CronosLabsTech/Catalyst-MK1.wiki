@@ -238,7 +238,8 @@ To exit configuration mode, move the drive stick. Catalyst will exit configurati
 <figure>
   <img
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-normal.webp"
-    alt="After 120s, ready to re-bind">
+    alt="After 120s, ready to re-bind"
+    width="150">
   <div>
     <sub><i>Status LEDs when connected and armed</i></sub>
   </div>
