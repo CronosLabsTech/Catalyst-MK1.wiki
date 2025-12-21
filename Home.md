@@ -211,8 +211,9 @@ The images below shows Catalyst in radio configuration mode for both transmitter
       <figure style="margin: 0;">
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but cannot find transmitter">
-        <figcaption style="margin-top: 0em;">
+          alt="Already paired, but cannot find transmitter"
+          style="display:block; margin:0 auto;">
+        <figcaption style="margin: 0; display:block; width:100%; text-align:center;">
           <sub><i>In config mode, waiting for transmitter</i></sub>
         </figcaption>
       </figure>
@@ -221,8 +222,9 @@ The images below shows Catalyst in radio configuration mode for both transmitter
       <figure style="margin: 0;">
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
-          alt="After 120s, ready to re-bind">
-        <figcaption style="margin-top: 0em;">
+          alt="After 120s, ready to re-bind"
+          style="display:block; margin:0 auto;">
+        <figcaption style="margin: 0; display:block; width:100%; text-align:center;">
           <sub><i>In config mode, transmitter connected</i></sub>
         </figcaption>
       </figure>
