@@ -138,7 +138,7 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
 
 <table>
   <tr>
-    <td align="center" width="150" valign="top">
+    <td align="center" width="175" valign="top"> <!-- Add some extra width for github padding -->
       <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
@@ -148,7 +148,7 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
         <sub><i>Already paired, but no transmitter connected</i></sub>
       </div>
     </td>
-    <td align="center" width="150" valign="top">
+    <td align="center" width="175" valign="top"> <!-- Add some extra width for github padding -->
       <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp"
@@ -208,7 +208,7 @@ The images below shows Catalyst in radio configuration mode for both transmitter
 
 <table cellspacing="12" cellpadding="0">
   <tr>
-    <td align="center" width="150" valign="top">
+    <td align="center" width="175" valign="top"> <!-- Add some extra width for github padding -->
       <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
@@ -218,7 +218,7 @@ The images below shows Catalyst in radio configuration mode for both transmitter
         <sub><i>In config mode, waiting for transmitter</i></sub>
       </div>
     </td>
-    <td align="center" width="150" valign="top">
+    <td align="center" width="175" valign="top"> <!-- Add some extra width for github padding -->
       <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
