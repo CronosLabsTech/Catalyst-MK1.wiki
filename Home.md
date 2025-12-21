@@ -123,7 +123,8 @@ On first power-up, Catalyst enters binding mode automatically (blue LED blinking
 <figure>
   <img
     src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-mode.webp"
-    alt="After 120s, ready to re-bind">
+    alt="After 120s, ready to re-bind"
+    width="150">
   <div>
     <sub><i>Radio pairing mode</i></sub>
   </div>
@@ -135,27 +136,27 @@ If the transmitter connects while in configuration mode (i.e., after 5s, red LED
 #### Rebinding
 If Catalyst is already paired to a transmitter but it cannot find it, the blue LED will blink once quickly, then stay off for about 1 second. To bind to a new transmitter, keep Catalyst powered on and searching for 120 seconds and it will re-enter binding mode.
 
-<table cellspacing="12" cellpadding="0">
+<table>
   <tr>
-    <td align="center" width="150">
-      <figure>
+    <td align="center" width="150" valign="top">
+      <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but no transmitter connected">
-        <div>
-          <sub><i>Already paired, but no transmitter connected</i></sub>
-        </div>
-      </figure>
+          alt="Already paired, but no transmitter connected"
+          width="150">
+        <br>
+        <sub><i>Already paired, but no transmitter connected</i></sub>
+      </div>
     </td>
-    <td align="center" width="150">
-      <figure>
+    <td align="center" width="150" valign="top">
+      <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-pairing-and-radio-config.webp"
-          alt="After 120s, ready to re-bind">
-        <div>
-          <sub><i>After 120s, ready to re-bind</i></sub>
-        </div>
-      </figure>
+          alt="After 120s, ready to re-bind"
+          width="150">
+        <br>
+        <sub><i>After 120s, ready to re-bind</i></sub>
+      </div>
     </td>
   </tr>
 </table>
@@ -207,25 +208,25 @@ The images below shows Catalyst in radio configuration mode for both transmitter
 
 <table cellspacing="12" cellpadding="0">
   <tr>
-    <td align="center" width="150">
-      <figure>
+    <td align="center" width="150" valign="top">
+      <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-disconnected-and-radio-config.webp"
-          alt="Already paired, but cannot find transmitter">
-        <div>
-          <sub><i>In config mode, waiting for transmitter</i></sub>
-        </div>
-      </figure>
+          alt="Already paired, but cannot find transmitter"
+          width="150">
+        <br>
+        <sub><i>In config mode, waiting for transmitter</i></sub>
+      </div>
     </td>
-    <td align="center" width="150">
-      <figure>
+    <td align="center" width="150" valign="top">
+      <div>
         <img
           src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-radio-connected-and-radio-config.webp"
-          alt="After 120s, ready to re-bind">
-        <div>
-          <sub><i>In config mode, transmitter connected</i></sub>
-        </div>
-      </figure>
+          alt="After 120s, ready to re-bind"
+          width="150">
+        <br>
+        <sub><i>In config mode, transmitter connected</i></sub>
+      </div>
     </td>
   </tr>
 </table>
