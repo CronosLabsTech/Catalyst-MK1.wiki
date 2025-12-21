@@ -69,7 +69,7 @@ Catalyst combines two AM32 based brushless ESCs and an AFHDS 2A receiver into a 
 ### Specifications
 
 - **Input Voltage:** 2–6S (see [Power Configurations](#power-configurations) for 5/6s use)
-- **Dimensions:** 19 × 29 × 5 mm  
+- **Dimensions:** 19 × 29 × 5 mm  [Step file](https://github.com/CronosLabsTech/Catalyst-MK1/tree/main/Mechanical)
 - **Weight:** 4 g  
 - **Antenna:** Compact 2.4 GHz chip antenna  
 - **Pads:** Castellated for easier soldering  
