@@ -69,7 +69,7 @@ Catalyst combines two AM32 based brushless ESCs and an AFHDS 2A receiver into a 
 ### Specifications
 
 - **Input Voltage:** 2–6S (see [Power Configurations](#power-configurations) for 5/6s use)
-- **Dimensions:** 19 × 29 × 5 mm  
+- **Dimensions:** 19 × 29 × 5 mm  [Step file](https://github.com/CronosLabsTech/Catalyst-MK1/tree/main/Mechanical)
 - **Weight:** 4 g  
 - **Antenna:** Compact 2.4 GHz chip antenna  
 - **Pads:** Castellated for easier soldering  
@@ -85,9 +85,12 @@ Catalyst combines two AM32 based brushless ESCs and an AFHDS 2A receiver into a 
 
 ### 1. Connect Power
 
-Use the double-sided power input solder pads to connect a 2–6 S LiPo battery pack. The image below shows battery connector properly soldered to the power pads. They can be soldered on the top or bottom side of the board.
+Use the double-sided power input solder pads to connect a 2–6 S LiPo battery pack. The image below shows battery connector properly soldered to the power pads. They can be soldered on the top or bottom side of the board. 
 
-> ⚠️ If using a 5S battery, use of an external capacitor and spike absorber is strongly recommended to prevent damage from voltage spikes. If using a 6S battery, these components are required.
+> ⚠️ Important: Before powering, ensure Catalyst is electrically isolated from any surface or holder used during soldering. This includes carbon fiber panels, which are conductive.
+
+> ⚠️ If using a 5S battery, we strongly recommend using the included external capacitor and a [spike absorber](https://repeat-robotics.com/products/tvs-spike-absorber-1?variant=52073405513909) to prevent damage from voltage spikes. If using a **6S battery, these components are required**.
+
 
 <img 
   alt="image" 
@@ -327,7 +330,7 @@ Full details are in the table below, but the most useful things to know are:
 
 ## Battery Configurations
 
-The table below lists the compatible battery configurations and their full-charge voltages. Note that 5S and 6S systems can produce voltage spikes from the motors that may damage Catalyst. If using these configurations, external capacitors and spike absorbers are *strongly* recommended. 
+The table below lists the compatible battery configurations and their full-charge voltages. Note that 5S and 6S systems can produce voltage spikes from the motors that may damage Catalyst. Appropriate protection is recommended.
 
 | **Cell Count** | **Standard** | **HV** |
 | :------------- | :----------- | :----- |
@@ -340,10 +343,10 @@ The table below lists the compatible battery configurations and their full-charg
 > <hr/>
 > 
 > ⚠️ **5S WARNING**  
-> An external capacitor and spike absorber are recommended for beetle use and beyond.  
+> An external capacitor and [spike absorber](https://repeat-robotics.com/products/tvs-spike-absorber-1?variant=52073405513909) are recommended for beetle use and beyond.  
 >   
 > 🔥 **6S CRITICAL WARNING**  
-> An external capacitor and spike absorber are required to prevent permanent damage.  
+> An external capacitor and [spike absorber](https://repeat-robotics.com/products/tvs-spike-absorber-1?variant=52073405513909) are required to prevent permanent damage.  
 > 
 > <hr/>
 
@@ -384,7 +387,7 @@ This section provides basic info on how to be successful when soldering Catalyst
 
 It is important to secure what you're soldering to avoid being burned or damaging parts. If using an alligator-clip style holder, **please clamp it to the FET/CAP portion of the board** (shown below), and not over the passives and ICs. These parts are larger and more secure to take a bit of firm pressure. Clips that are too strong could still damage catalyst, proceed with caution.
 
-**When using alligator clips, be sure to use rubber jaws or wrap them with electrical tape to avoid damage to the board.**
+**When using alligator clips, be sure to use rubber jaws or wrap them with electrical tape to avoid damage to the board. Never power Catalyst when the board is held this way, as the metal teeth could puncture the insulation and short out components.**
 
 <img
   src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/20251209_232815.webp"
