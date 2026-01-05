@@ -276,7 +276,7 @@ Configuration is controlled via **Channel 5** pulses (high = 2000 µs, low = 100
 Catalyst uses open-source **AM32 ESC firmware** and supports configuration for both left and right motors. The default configuration matches [RR’s brushless MK3/4 motors](https://repeat-robotics.com/products/repeat-mini-mk4).
 
 If custom configuration is needed, you can configure AM32 settings by following these steps:  
-1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = Right Motor ESC, CH4 = Left Motor RSC**  
+1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = LEFT Motor ESC, CH4 = RIGHT Motor ESC**  
    <img
    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32-configuration-config-pins.webp"  
    alt="motor_wires"

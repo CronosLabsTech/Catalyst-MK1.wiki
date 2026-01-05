@@ -1,4 +1,7 @@
 .venv/*
 
+# Affinity lock files
+**/*~lock~
+
 # macOS Files
 .DS_Store
