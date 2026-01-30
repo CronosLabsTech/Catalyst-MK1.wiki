@@ -390,6 +390,7 @@ You can confirm this by disconnecting your weapon ESC signal wire from Catalyst 
 5. Turn on your controller, and flip your CH5 switch off->on 9 times. Once finished, The blue LED will blink 9 times back at you. 
 6. AM32 config mode detection is disabled. If you wish to make configuration changes to your drive ESC's, you will need to re-enable this feature by repeating this process. 
 
+
 ### Drive motors are spinning slower than expected or compared to RR DESC
 
 If you notice that your drive motors are spinning slower than expected, you likely need to configure Catalyst's AM32 settings to match the KV of your drive motors. Catalyst ships preconfigured for the Repeat Mini MK3/MK4s, at 3500kV, and significant KV mis-matches will result in slower than desired drive speeds.
@@ -399,17 +400,19 @@ To update Catalyst's KV setting to match your motors, please follow the instruct
 Some common drive motors and their respective KV ratings are included below for reference:
 
 - Repeat Robotics
- - Tangent Drive 1406 - Antweight drive motor - 1500kV
- - Tangent Drive 2207 - Beetleweight drive motor - 1200kV
- - Compact 1806 - Beetleweight planateary gearmotor - 2300kV
- - Max 2006 Beetleweight planatary gearmotor - 2100kV
- - Pro 2006/2207 - Beetleweight planatary gearmotor - 1900kV, or 2500kV
+  - Tangent Drive 1406 - Antweight drive motor - 1500kV
+  - Tangent Drive 2207 - Beetleweight drive motor - 1200kV
+  - Compact 1806 - Beetleweight planateary gearmotor - 2300kV
+  - Max 2006 Beetleweight planatary gearmotor - 2100kV
+  - Pro 2006/2207 - Beetleweight planatary gearmotor - 1900kV, or 2500kV
+
 
 - FingerTech
   - Mega Spark - Beetleweight drive motor - 750kV, or 1500kV, or 2300kV
 
+
 - Just Cuz Robotics
- - Blitz Pro 2306  - Beetleweight drive motor - 3s=325kV, 6s=650kV
+  - Blitz Pro 2306  - Beetleweight drive motor - 3s=325kV, 6s=650kV
 
 
 ## Soldering Catalyst
