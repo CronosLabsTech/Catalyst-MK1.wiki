@@ -21,9 +21,11 @@ Use the purchase date below to determine which configuration your board likely h
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Liability](#liability)
 - [Functional Overview](#functional-overview)
   - [Specifications](#specifications)
+- [Suppliers](#suppliers)
 - [Quick Start](#quick-start)
   - [1. Connect Power](#1-connect-power)
   - [2. Connect Motors](#2-connect-motors)
@@ -40,12 +42,18 @@ Use the purchase date below to determine which configuration your board likely h
   - [Exiting configuration mode](#exiting-configuration-mode)
   - [Configuration Commands](#configuration-commands)
 - [AM32 Configuration](#am32-configuration)
+  - [Example Configurations (by Batch / Supplier)](#example-configurations-by-batch--supplier)
+    - [Units purchased from Repeat Robotics or Palm Beach Bots after 4-1-26 (2060KV default)](#units-purchased-from-repeat-robotics-or-palm-beach-bots-after-4-1-26-2060kv-default)
+    - [Units purchased from Just 'Cuz Robotics after 4-1-26 (3000kV default)](#units-purchased-from-just-cuz-robotics-after-4-1-26-3000kv-default)
+    - [Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)](#units-purchased-from-fingertech-robotics-after-4-1-26-3000kv-default)
 - [LED Status Indicators](#led-status-indicators)
 - [Battery Configurations](#battery-configurations)
 - [Failsafe](#failsafe)
 - [Integration Considerations](#integration-considerations)
 - [Radio Firmware Upgrading](#radio-firmware-upgrading)
 - [Troubleshooting](#troubleshooting)
+  - [Catalyst does not enter binding mode or connect to controller](#catalyst-does-not-enter-binding-mode-or-connect-to-controller)
+  - [Drive motors are spinning slower than expected or compared to RR DESC](#drive-motors-are-spinning-slower-than-expected-or-compared-to-rr-desc)
 - [Soldering Catalyst](#soldering-catalyst)
   - [1. Secure Catalyst](#1-secure-catalyst)
   - [2. Tin Catalyst Pads and wires](#2-tin-catalyst-pads-and-wires)
@@ -96,6 +104,19 @@ Catalyst combines two AM32 based brushless ESCs and an AFHDS 2A receiver into a 
 - **Supports:** Mixing and AUX switch for inverting controls  
 - **Recommended Robot Weight:** 1 lb – 3 lb  
 
+## Suppliers
+
+Catalyst is available through the following vendors:
+
+- [Repeat Robotics](https://repeat-robotics.com/products/catalyst-dual-brushless-esc-with-integrated-radio?_pos=1&_psq=catakyst&_ss=e&_v=1.0)
+- [Palm Beach Bots](https://palmbeachbots.com/products/catalyst-dual-brushless-esc-with-rx-afhds2a?_pos=1&_psq=catalyst&_ss=e&_v=1.0)
+- [Just 'Cuz Robotics](https://justcuzrobotics.com/products/catalyst-dual-brushless-esc-with-integrated-rx-afhds2a?_pos=1&_psq=catalyst&_ss=e&_v=1.0)
+- [Fingertech Robotics](https://www.fingertechrobotics.com/proddetail.php?prod=Catalyst-MK1)
+- [Bristol Bot Builders](https://shop.bristolbotbuilders.com/product/catalyst/)
+
+> ⚠️ Default configuration varies by supplier and purchase date. See [AM32 Configuration](#am32-configuration) for details.
+>
+> Interested in carrying Catalyst? Please reach out to us at cronoslabstech@gmail.com for vendor inquiries.
 
 ## Quick Start
 
@@ -187,14 +208,14 @@ If Catalyst is already paired to a transmitter but it cannot find it, the blue L
 <img 
   alt="image" 
   src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/wiring-dual-drive-single-weapon.webp"
-  width="100%">
+  width="80%">
 
 #### Dual Brushless Drive, Brushless Weapon Motor, BEC, and Servo
 
 <img 
   alt="image" 
   src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/wiring-dual-drive-weapon-bec-servo.webp"
-  width="100%">
+  width="80%">
 
 
 ## Channel Mapping
@@ -303,7 +324,7 @@ The following screenshots show default AM32 configurations for different Catalys
 <img 
 src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_after_4-1.webp" 
 alt="AM32_defaults"
-width="600">
+width="700">
 
 [⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_default_EEPROM_after_4-1.bin)
 
@@ -312,7 +333,7 @@ width="600">
 <img 
 src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_JCR.webp" 
 alt="AM32_defaults_JCR"
-width="600">
+width="700">
 
 [⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_JCR_default_EEPROM.bin)
 #### Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)
@@ -320,12 +341,16 @@ width="600">
 <img 
 src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_FT_after_4-1.webp" 
 alt="AM32_defaults_FT"
-width="600">
+width="700">
 
 [⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_FT_default_EEPROM.bin)
 
-
+---
 If custom configuration is needed, you can configure AM32 settings by following these steps:  
+
+> ⚠️ **Note:** AM32 configuration mode is **disabled by default** on newer units.  
+> To enable it, use **Radio Configuration Mode** and toggle AM32 configurability (**9 pulses on Channel 5**). See [Radio Configuration Mode](#radio-configuration-mode) for details.
+
 1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = LEFT Motor ESC, CH4 = RIGHT Motor ESC**  
    <img
    src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32-configuration-config-pins.webp"  
@@ -337,7 +362,7 @@ If custom configuration is needed, you can configure AM32 settings by following 
 3. Connect battery to Catalyst power input pads **VBAT/GND**
 4. Connect ESC programmer to computer
 5. Power Catalyst (leave remote off) 
-   - With AM32 Configuration enabled (default), the red LED will blink at ~1Hz, indicating it's ready for configuration
+   - When AM32 Configuration is enabled, the red LED will blink at ~1Hz, indicating it's ready for configuration
 
      <img
      src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/led-am32-config-mode.webp"  

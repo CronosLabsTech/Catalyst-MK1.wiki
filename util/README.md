@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Image Optimization Utility](#image-optimization-utility)
+  - [Install](#install)
+  - [Optimize still images (recommended first pass)](#optimize-still-images-recommended-first-pass)
+  - [Optimize a single file](#optimize-a-single-file)
+  - [Include GIF animations (optional)](#include-gif-animations-optional)
+  - [Dry run](#dry-run)
+  - [Destructive options](#destructive-options)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Image Optimization Utility
 
 This repo is image-heavy; these utilities help reduce page load times by generating smaller, modern image formats.
