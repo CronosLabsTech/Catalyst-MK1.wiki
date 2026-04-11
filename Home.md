@@ -301,7 +301,7 @@ The following screenshots show default AM32 configurations for different Catalys
 #### Units purchased from Repeat Robotics or Palm Beach Bots after 4-1-26 (2060KV default)
 
 <img 
-src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_after_4-1.webp" 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_after_4-1.webp" 
 alt="AM32_defaults"
 width="600">
 
@@ -310,7 +310,7 @@ width="600">
 #### Units purchased from Just 'Cuz Robotics after 4-1-26 (3000kV default)
 
 <img 
-src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_JCR.webp" 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_JCR.webp" 
 alt="AM32_defaults_JCR"
 width="600">
 
@@ -318,7 +318,7 @@ width="600">
 #### Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)
 
 <img 
-src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_FT_after_4-1.webp" 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_FT_after_4-1.webp" 
 alt="AM32_defaults_FT"
 width="600">
 
