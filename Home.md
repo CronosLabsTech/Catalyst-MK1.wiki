@@ -1,5 +1,21 @@
 # Catalyst - Dual Brushless ESC & AFHDS 2A Receiver
 
+## ⚠️ Production Changes
+
+The latest batch of Catalyst is shipping with some changes to the default AM32 configuration settings. 
+Use the purchase date below to determine which configuration your board likely has.
+
+### Units purchased **before 4-1-26**
+- Default motor KV: 3500KV
+- AM32 Config Mode Detection: Enabled
+
+### Units purchased **after 4-1-26**
+- Default motor KV: 2060KV
+- AM32 Config Mode Detection: Disabled by default
+- An AM32 configuration LED behavior bug was fixed
+
+> ⚠️ If you're unsure which version you have, we recommend verifying settings via the steps in the [AM32 Configuration](#am32-configuration).
+
 ## Table of Contents
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -276,7 +292,38 @@ Configuration is controlled via **Channel 5** pulses (high = 2000 µs, low = 100
 
 ## AM32 Configuration
 
-Catalyst uses open-source **AM32 ESC firmware** and supports configuration for both left and right motors. The default configuration matches [RR’s brushless MK3/4 motors](https://repeat-robotics.com/products/repeat-mini-mk4).
+Catalyst uses open-source **AM32 ESC firmware** and supports configuration for both left and right motors. 
+
+---
+### Example Configurations (by Batch / Supplier)
+The following screenshots show default AM32 configurations for different Catalyst production batches and suppliers.
+
+#### Units purchased from Repeat Robotics or Palm Beach Bots after 4-1-26 (2060KV default)
+
+<img 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_after_4-1.webp" 
+alt="AM32_defaults"
+width="600">
+
+[⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_default_EEPROM_after_4-1.bin)
+
+#### Units purchased from Just 'Cuz Robotics after 4-1-26 (3000kV default)
+
+<img 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_JCR.webp" 
+alt="AM32_defaults_JCR"
+width="600">
+
+[⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_JCR_default_EEPROM.bin)
+#### Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)
+
+<img 
+src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/am32/AM32_defaults_FT_after_4-1.webp" 
+alt="AM32_defaults_FT"
+width="600">
+
+[⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_FT_default_EEPROM.bin)
+
 
 If custom configuration is needed, you can configure AM32 settings by following these steps:  
 1. Connect AM32 Programmer signal pin to appropriate weapon PWM pad **CH3 = LEFT Motor ESC, CH4 = RIGHT Motor ESC**  
