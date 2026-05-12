@@ -336,7 +336,7 @@ alt="AM32_defaults_JCR"
 width="700">
 
 [⬇️ Download configuration (.bin)](https://raw.githubusercontent.com/CronosLabsTech/Catalyst-MK1/main/AM32-Config-Archive/Catalyst_JCR_default_EEPROM.bin)
-#### Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)
+#### Units purchased from Fingertech Robotics after 4-1-26 (1500kV default)
 
 <img 
 src="https://raw.githubusercontent.com/wiki/CronosLabsTech/Catalyst-MK1/images/AM32_defaults_FT_after_4-1.webp" 
