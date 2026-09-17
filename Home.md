@@ -1,5 +1,14 @@
 # Catalyst - Dual Brushless ESC & AFHDS 2A Receiver
 
+> <hr/>
+>
+> ⚠️ **AM32 WEB CONFIGURATOR ISSUE**  
+> A recent update to the [AM32 web configurator](https://am32.ca/configurator) broke compatibility with Catalyst's AM32 passthrough. If you want to change your Catalyst's AM32 settings and the configurator can't connect, **[update your Catalyst firmware using these instructions](Updating-Catalyst-Firmware)**.  
+> This only affects users who want to change AM32 settings. The defaults work for most applications, so most users don't need to do anything.  
+> Future production batches sent to our suppliers will come pre-flashed with the fixed firmware. Units already in stock at vendors may still need the update.
+>
+> <hr/>
+
 ## ⚠️ Production Changes
 
 The latest batch of Catalyst is shipping with some changes to the default AM32 configuration settings. 
@@ -45,7 +54,7 @@ Use the purchase date below to determine which configuration your board likely h
   - [Example Configurations (by Batch / Supplier)](#example-configurations-by-batch--supplier)
     - [Units purchased from Repeat Robotics or Palm Beach Bots after 4-1-26 (2060KV default)](#units-purchased-from-repeat-robotics-or-palm-beach-bots-after-4-1-26-2060kv-default)
     - [Units purchased from Just 'Cuz Robotics after 4-1-26 (3000kV default)](#units-purchased-from-just-cuz-robotics-after-4-1-26-3000kv-default)
-    - [Units purchased from Fingertech Robotics after 4-1-26 (3000kV default)](#units-purchased-from-fingertech-robotics-after-4-1-26-3000kv-default)
+    - [Units purchased from Fingertech Robotics after 4-1-26 (1500kV default)](#units-purchased-from-fingertech-robotics-after-4-1-26-1500kv-default)
 - [LED Status Indicators](#led-status-indicators)
 - [Battery Configurations](#battery-configurations)
 - [Failsafe](#failsafe)
@@ -53,6 +62,7 @@ Use the purchase date below to determine which configuration your board likely h
 - [Radio Firmware Upgrading](#radio-firmware-upgrading)
 - [Troubleshooting](#troubleshooting)
   - [Catalyst does not enter binding mode or connect to controller](#catalyst-does-not-enter-binding-mode-or-connect-to-controller)
+  - [AM32 web configurator can't connect to Catalyst](#am32-web-configurator-cant-connect-to-catalyst)
   - [Drive motors are spinning slower than expected or compared to RR DESC](#drive-motors-are-spinning-slower-than-expected-or-compared-to-rr-desc)
 - [Soldering Catalyst](#soldering-catalyst)
   - [1. Secure Catalyst](#1-secure-catalyst)
@@ -369,6 +379,7 @@ If custom configuration is needed, you can configure AM32 settings by following 
      alt="motor_wires"
      height="150">
 6. Use https://am32.ca/configurator or similar to connect to the programmer and configure settings as desired
+   > ⚠️ **NOTE:** If the web configurator can't connect, your Catalyst needs a firmware update. See [Updating Catalyst Firmware](Updating-Catalyst-Firmware).
 7. Repeat for other drive side by using other weapon PWM pad
 8. Remove wires after configuration, Catalyst will startup normally once the programmer is disconnected.
 
@@ -439,7 +450,7 @@ No transmitter setup required — loss of signal turns off all outputs.
 
 > **NOTE:** this is separate from AM32 ESC firmware upgrading, which is also possible. See the [AM32 Configuration](#am32-configuration) section for more details on upgrading AM32.
 
-Catalyst supports user firmware updates of the radio firmware. Soldering an AM32 programmer to the PRG test point and running a SW utility (*coming soon*) will allow users to access bug fixes and enhancements throughout the evolution of this product. 
+Catalyst supports user firmware updates of the radio firmware. Soldering an AM32 programmer to the PRG test point and running a SW utility will allow users to access bug fixes and enhancements throughout the evolution of this product. See [Updating Catalyst Firmware](Updating-Catalyst-Firmware) for step-by-step instructions.
 
 <!-- TODO: Make this a real image to match the style of the rest of this doc -->
 <img
@@ -462,6 +473,9 @@ You can confirm this by disconnecting your weapon ESC signal wire from Catalyst 
 5. Turn on your controller, and flip your CH5 switch off->on 9 times. Once finished, The blue LED will blink 9 times back at you. 
 6. AM32 config mode detection is disabled. If you wish to make configuration changes to your drive ESC's, you will need to re-enable this feature by repeating this process. 
 
+### AM32 web configurator can't connect to Catalyst
+
+A recent update to the AM32 web configurator broke compatibility with Catalyst's AM32 passthrough. This only matters if you want to change AM32 settings; the defaults work for most applications. To fix this, update your Catalyst firmware by following the [Updating Catalyst Firmware](Updating-Catalyst-Firmware) instructions.
 
 ### Drive motors are spinning slower than expected or compared to RR DESC
 
