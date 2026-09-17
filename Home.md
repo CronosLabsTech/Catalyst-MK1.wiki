@@ -3,9 +3,8 @@
 > <hr/>
 >
 > ⚠️ **AM32 WEB CONFIGURATOR ISSUE**  
-> A recent update to the [AM32 web configurator](https://am32.ca/configurator) broke compatibility with Catalyst's AM32 passthrough. If you want to change your Catalyst's AM32 settings and the configurator can't connect, **[update your Catalyst firmware using these instructions](Updating-Catalyst-Firmware)**.  
+> A recent update to the [AM32 web configurator](https://am32.ca/configurator) broke compatibility with Catalyst's AM32 passthrough. If you want to change your Catalyst's AM32 settings and the configurator can't connect, see the **[AM32 Configurator Compatibility advisory](Known-Issue-AM32-Configurator-Compatibility)**.
 > This only affects users who want to change AM32 settings. The defaults work for most applications, so most users don't need to do anything.  
-> Future production batches sent to our suppliers will come pre-flashed with the fixed firmware. Units already in stock at vendors may still need the update.
 >
 > <hr/>
 
@@ -29,7 +28,6 @@ Use the purchase date below to determine which configuration your board likely h
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 
 - [Liability](#liability)
 - [Functional Overview](#functional-overview)
@@ -379,7 +377,7 @@ If custom configuration is needed, you can configure AM32 settings by following 
      alt="motor_wires"
      height="150">
 6. Use https://am32.ca/configurator or similar to connect to the programmer and configure settings as desired
-   > ⚠️ **NOTE:** If the web configurator can't connect, your Catalyst needs a firmware update. See [Updating Catalyst Firmware](Updating-Catalyst-Firmware).
+   > ⚠️ **NOTE:** If the web configurator can't connect, see the [AM32 Configurator Compatibility advisory](Known-Issue-AM32-Configurator-Compatibility).
 7. Repeat for other drive side by using other weapon PWM pad
 8. Remove wires after configuration, Catalyst will startup normally once the programmer is disconnected.
 
@@ -450,7 +448,7 @@ No transmitter setup required — loss of signal turns off all outputs.
 
 > **NOTE:** this is separate from AM32 ESC firmware upgrading, which is also possible. See the [AM32 Configuration](#am32-configuration) section for more details on upgrading AM32.
 
-Catalyst supports user firmware updates of the radio firmware. Soldering an AM32 programmer to the PRG test point and running a SW utility will allow users to access bug fixes and enhancements throughout the evolution of this product. See [Updating Catalyst Firmware](Updating-Catalyst-Firmware) for step-by-step instructions.
+Catalyst supports user firmware updates of the radio firmware. Soldering an AM32 programmer to the PRG test point and running a SW utility will allow users to access bug fixes and enhancements throughout the evolution of this product. See [Updating Catalyst Radio Firmware](Updating-Catalyst-Firmware) for step-by-step instructions.
 
 <!-- TODO: Make this a real image to match the style of the rest of this doc -->
 <img
@@ -475,7 +473,7 @@ You can confirm this by disconnecting your weapon ESC signal wire from Catalyst 
 
 ### AM32 web configurator can't connect to Catalyst
 
-A recent update to the AM32 web configurator broke compatibility with Catalyst's AM32 passthrough. This only matters if you want to change AM32 settings; the defaults work for most applications. To fix this, update your Catalyst firmware by following the [Updating Catalyst Firmware](Updating-Catalyst-Firmware) instructions.
+A recent update to the AM32 web configurator broke compatibility with Catalyst's AM32 passthrough. This only matters if you want to change AM32 settings; the defaults work for most applications. See the [AM32 Configurator Compatibility advisory](Known-Issue-AM32-Configurator-Compatibility) for both solutions.
 
 ### Drive motors are spinning slower than expected or compared to RR DESC
 
